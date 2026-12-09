@@ -4,7 +4,7 @@
 set -euo pipefail
 
 # ---- edit these two lines after publishing the release -----------------------
-REPO="YOUR_GITHUB_USER/Data-Analytics-Portfolio"
+REPO="EITONDOUGLAS/eigenvalues_assignment"
 TAG="v1.0-data"
 # -----------------------------------------------------------------------------
 

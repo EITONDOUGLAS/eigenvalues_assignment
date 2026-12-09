@@ -2,7 +2,9 @@
 
 The nine projects share ~390 MB of raw/derived datasets plus one 598 MB model bundle.
 GitHub rejects individual files over 100 MB, so these files are **not committed**. They are
-published as **GitHub Release assets** instead.
+published as **GitHub Release assets** on
+[`EITONDOUGLAS/eigenvalues_assignment`](https://github.com/EITONDOUGLAS/eigenvalues_assignment/releases/tag/v1.0-data)
+(tag **`v1.0-data`**).
 
 ## What lives in the release
 

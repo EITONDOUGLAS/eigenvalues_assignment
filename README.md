@@ -6,6 +6,15 @@ real data, a reproducible pipeline, a trained model, reports and an interactive 
 
 > Every model is trained from scratch by its own `pipeline.py`; every dashboard runs standalone.
 
+> **Repository:** [`EITONDOUGLAS/eigenvalues_assignment`](https://github.com/EITONDOUGLAS/eigenvalues_assignment/tree/project)
+> on the **`project`** branch. The `main` and `loan` branches hold a separate loan project and
+> are intentionally left untouched.
+
+```bash
+git clone -b project git@github.com:EITONDOUGLAS/eigenvalues_assignment.git
+cd eigenvalues_assignment
+```
+
 ---
 
 ## Projects
