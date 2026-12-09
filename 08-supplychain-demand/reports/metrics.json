@@ -1,0 +1,5752 @@
+{
+  "dataset": {
+    "records": 844338,
+    "stores": 1115,
+    "start": "2013-01-01",
+    "end": "2015-07-31",
+    "total_sales": 5873180623.0,
+    "avg_daily_store_sales": 6955.959133664481,
+    "test_start": "2015-06-17"
+  },
+  "models": {
+    "Ridge Regression": {
+      "mae": 989.2984172444574,
+      "rmse": 1384.994406362728,
+      "r2": 0.7905244049823685,
+      "wape": 0.1408607962290273
+    },
+    "Random Forest": {
+      "mae": 710.7204597661266,
+      "rmse": 1038.5340083497238,
+      "r2": 0.882218023114175,
+      "wape": 0.10119560297869046
+    },
+    "Histogram Gradient Boosting": {
+      "mae": 747.0709466891146,
+      "rmse": 1051.6244322888551,
+      "r2": 0.879230093836727,
+      "wape": 0.10637135019715557
+    }
+  },
+  "selected_model": "Random Forest",
+  "forecast": {
+    "dates": [
+      "2015-06-17",
+      "2015-06-18",
+      "2015-06-19",
+      "2015-06-20",
+      "2015-06-21",
+      "2015-06-22",
+      "2015-06-23",
+      "2015-06-24",
+      "2015-06-25",
+      "2015-06-26",
+      "2015-06-27",
+      "2015-06-28",
+      "2015-06-29",
+      "2015-06-30",
+      "2015-07-01",
+      "2015-07-02",
+      "2015-07-03",
+      "2015-07-04",
+      "2015-07-05",
+      "2015-07-06",
+      "2015-07-07",
+      "2015-07-08",
+      "2015-07-09",
+      "2015-07-10",
+      "2015-07-11",
+      "2015-07-12",
+      "2015-07-13",
+      "2015-07-14",
+      "2015-07-15",
+      "2015-07-16",
+      "2015-07-17",
+      "2015-07-18",
+      "2015-07-19",
+      "2015-07-20",
+      "2015-07-21",
+      "2015-07-22",
+      "2015-07-23",
+      "2015-07-24",
+      "2015-07-25",
+      "2015-07-26",
+      "2015-07-27",
+      "2015-07-28",
+      "2015-07-29",
+      "2015-07-30",
+      "2015-07-31"
+    ],
+    "actual": [
+      8618478,
+      8191358,
+      8458252,
+      6390661,
+      249849,
+      6552538,
+      6292372,
+      6257424,
+      6211764,
+      6634687,
+      6538314,
+      262669,
+      11916672,
+      11483932,
+      8989672,
+      8446293,
+      8530388,
+      6054276,
+      269248,
+      7540473,
+      6393024,
+      6915625,
+      6938182,
+      7064909,
+      6262022,
+      277047,
+      10841267,
+      9340405,
+      8756137,
+      8373873,
+      7949337,
+      6448982,
+      298418,
+      7339321,
+      6356482,
+      6110388,
+      6687068,
+      6601325,
+      6021666,
+      285865,
+      10707292,
+      9115073,
+      8499962,
+      8798854,
+      10109742
+    ],
+    "predicted": [
+      8567390.0,
+      8547314.0,
+      8937869.0,
+      6223632.0,
+      241159.0,
+      6518886.0,
+      6162064.0,
+      6072721.0,
+      6061261.0,
+      6647628.0,
+      6228257.0,
+      242989.0,
+      10457289.0,
+      10152927.0,
+      9276164.0,
+      8979143.0,
+      8398175.0,
+      6703521.0,
+      251179.0,
+      6977713.0,
+      6555219.0,
+      6255878.0,
+      6290554.0,
+      6875158.0,
+      6186829.0,
+      253374.0,
+      10697586.0,
+      8989713.0,
+      8272314.0,
+      8190738.0,
+      8155929.0,
+      5961851.0,
+      248317.0,
+      6551914.0,
+      6137929.0,
+      6075318.0,
+      6074673.0,
+      6410833.0,
+      5866749.0,
+      246368.0,
+      10381202.0,
+      8575368.0,
+      8231050.0,
+      9038790.0,
+      9926808.0
+    ]
+  },
+  "store_stats": {
+    "1": {
+      "store_mean_sales": 4778.83,
+      "store_mean_customers": 567.07,
+      "store_promo_share": 0.45
+    },
+    "2": {
+      "store_mean_sales": 4951.47,
+      "store_mean_customers": 582.9,
+      "store_promo_share": 0.45
+    },
+    "3": {
+      "store_mean_sales": 6943.26,
+      "store_mean_customers": 752.86,
+      "store_promo_share": 0.45
+    },
+    "4": {
+      "store_mean_sales": 9622.23,
+      "store_mean_customers": 1324.35,
+      "store_promo_share": 0.45
+    },
+    "5": {
+      "store_mean_sales": 4682.91,
+      "store_mean_customers": 538.52,
+      "store_promo_share": 0.45
+    },
+    "6": {
+      "store_mean_sales": 5563.17,
+      "store_mean_customers": 641.75,
+      "store_promo_share": 0.45
+    },
+    "7": {
+      "store_mean_sales": 8764.44,
+      "store_mean_customers": 944.93,
+      "store_promo_share": 0.45
+    },
+    "8": {
+      "store_mean_sales": 5492.94,
+      "store_mean_customers": 655.13,
+      "store_promo_share": 0.45
+    },
+    "9": {
+      "store_mean_sales": 6519.45,
+      "store_mean_customers": 577.8,
+      "store_promo_share": 0.45
+    },
+    "10": {
+      "store_mean_sales": 5549.56,
+      "store_mean_customers": 593.82,
+      "store_promo_share": 0.45
+    },
+    "11": {
+      "store_mean_sales": 8064.91,
+      "store_mean_customers": 1135.72,
+      "store_promo_share": 0.45
+    },
+    "12": {
+      "store_mean_sales": 7584.67,
+      "store_mean_customers": 897.68,
+      "store_promo_share": 0.45
+    },
+    "13": {
+      "store_mean_sales": 5019.41,
+      "store_mean_customers": 384.5,
+      "store_promo_share": 0.44
+    },
+    "14": {
+      "store_mean_sales": 5514.36,
+      "store_mean_customers": 633.25,
+      "store_promo_share": 0.45
+    },
+    "15": {
+      "store_mean_sales": 6663.37,
+      "store_mean_customers": 663.8,
+      "store_promo_share": 0.45
+    },
+    "16": {
+      "store_mean_sales": 7655.17,
+      "store_mean_customers": 851.56,
+      "store_promo_share": 0.45
+    },
+    "17": {
+      "store_mean_sales": 6349.34,
+      "store_mean_customers": 794.18,
+      "store_promo_share": 0.45
+    },
+    "18": {
+      "store_mean_sales": 6535.75,
+      "store_mean_customers": 713.27,
+      "store_promo_share": 0.45
+    },
+    "19": {
+      "store_mean_sales": 6450.61,
+      "store_mean_customers": 625.72,
+      "store_promo_share": 0.45
+    },
+    "20": {
+      "store_mean_sales": 7701.92,
+      "store_mean_customers": 845.25,
+      "store_promo_share": 0.44
+    },
+    "21": {
+      "store_mean_sales": 5462.58,
+      "store_mean_customers": 517.66,
+      "store_promo_share": 0.45
+    },
+    "22": {
+      "store_mean_sales": 4501.92,
+      "store_mean_customers": 504.03,
+      "store_promo_share": 0.44
+    },
+    "23": {
+      "store_mean_sales": 5521.16,
+      "store_mean_customers": 483.11,
+      "store_promo_share": 0.45
+    },
+    "24": {
+      "store_mean_sales": 9366.37,
+      "store_mean_customers": 836.92,
+      "store_promo_share": 0.45
+    },
+    "25": {
+      "store_mean_sales": 11207.64,
+      "store_mean_customers": 1580.68,
+      "store_promo_share": 0.45
+    },
+    "26": {
+      "store_mean_sales": 6660.15,
+      "store_mean_customers": 556.28,
+      "store_promo_share": 0.45
+    },
+    "27": {
+      "store_mean_sales": 9474.66,
+      "store_mean_customers": 1078.47,
+      "store_promo_share": 0.45
+    },
+    "28": {
+      "store_mean_sales": 5348.5,
+      "store_mean_customers": 588.0,
+      "store_promo_share": 0.45
+    },
+    "29": {
+      "store_mean_sales": 7335.31,
+      "store_mean_customers": 653.19,
+      "store_promo_share": 0.45
+    },
+    "30": {
+      "store_mean_sales": 5362.97,
+      "store_mean_customers": 787.62,
+      "store_promo_share": 0.45
+    },
+    "31": {
+      "store_mean_sales": 5867.04,
+      "store_mean_customers": 588.05,
+      "store_promo_share": 0.45
+    },
+    "32": {
+      "store_mean_sales": 4050.12,
+      "store_mean_customers": 476.67,
+      "store_promo_share": 0.44
+    },
+    "33": {
+      "store_mean_sales": 8454.34,
+      "store_mean_customers": 840.39,
+      "store_promo_share": 0.45
+    },
+    "34": {
+      "store_mean_sales": 8013.7,
+      "store_mean_customers": 994.3,
+      "store_promo_share": 0.45
+    },
+    "35": {
+      "store_mean_sales": 9630.37,
+      "store_mean_customers": 728.88,
+      "store_promo_share": 0.45
+    },
+    "36": {
+      "store_mean_sales": 9315.28,
+      "store_mean_customers": 1090.03,
+      "store_promo_share": 0.44
+    },
+    "37": {
+      "store_mean_sales": 7136.45,
+      "store_mean_customers": 785.23,
+      "store_promo_share": 0.45
+    },
+    "38": {
+      "store_mean_sales": 5998.41,
+      "store_mean_customers": 536.09,
+      "store_promo_share": 0.45
+    },
+    "39": {
+      "store_mean_sales": 4858.02,
+      "store_mean_customers": 632.1,
+      "store_promo_share": 0.45
+    },
+    "40": {
+      "store_mean_sales": 4929.71,
+      "store_mean_customers": 668.74,
+      "store_promo_share": 0.45
+    },
+    "41": {
+      "store_mean_sales": 5308.51,
+      "store_mean_customers": 396.2,
+      "store_promo_share": 0.44
+    },
+    "42": {
+      "store_mean_sales": 10179.7,
+      "store_mean_customers": 1103.02,
+      "store_promo_share": 0.45
+    },
+    "43": {
+      "store_mean_sales": 6845.84,
+      "store_mean_customers": 612.88,
+      "store_promo_share": 0.45
+    },
+    "44": {
+      "store_mean_sales": 5496.06,
+      "store_mean_customers": 643.15,
+      "store_promo_share": 0.45
+    },
+    "45": {
+      "store_mean_sales": 5346.78,
+      "store_mean_customers": 415.93,
+      "store_promo_share": 0.45
+    },
+    "46": {
+      "store_mean_sales": 5356.25,
+      "store_mean_customers": 662.27,
+      "store_promo_share": 0.44
+    },
+    "47": {
+      "store_mean_sales": 7136.26,
+      "store_mean_customers": 922.21,
+      "store_promo_share": 0.45
+    },
+    "48": {
+      "store_mean_sales": 3962.77,
+      "store_mean_customers": 433.0,
+      "store_promo_share": 0.45
+    },
+    "49": {
+      "store_mean_sales": 7278.01,
+      "store_mean_customers": 530.71,
+      "store_promo_share": 0.45
+    },
+    "50": {
+      "store_mean_sales": 4241.77,
+      "store_mean_customers": 358.24,
+      "store_promo_share": 0.45
+    },
+    "51": {
+      "store_mean_sales": 6640.71,
+      "store_mean_customers": 496.5,
+      "store_promo_share": 0.44
+    },
+    "52": {
+      "store_mean_sales": 7459.22,
+      "store_mean_customers": 507.97,
+      "store_promo_share": 0.44
+    },
+    "53": {
+      "store_mean_sales": 5257.22,
+      "store_mean_customers": 567.18,
+      "store_promo_share": 0.45
+    },
+    "54": {
+      "store_mean_sales": 7911.28,
+      "store_mean_customers": 733.62,
+      "store_promo_share": 0.45
+    },
+    "55": {
+      "store_mean_sales": 4578.58,
+      "store_mean_customers": 558.02,
+      "store_promo_share": 0.45
+    },
+    "56": {
+      "store_mean_sales": 7267.7,
+      "store_mean_customers": 504.07,
+      "store_promo_share": 0.45
+    },
+    "57": {
+      "store_mean_sales": 10702.64,
+      "store_mean_customers": 998.44,
+      "store_promo_share": 0.45
+    },
+    "58": {
+      "store_mean_sales": 6281.02,
+      "store_mean_customers": 511.47,
+      "store_promo_share": 0.44
+    },
+    "59": {
+      "store_mean_sales": 5509.27,
+      "store_mean_customers": 565.95,
+      "store_promo_share": 0.45
+    },
+    "60": {
+      "store_mean_sales": 7988.02,
+      "store_mean_customers": 712.36,
+      "store_promo_share": 0.45
+    },
+    "61": {
+      "store_mean_sales": 4683.2,
+      "store_mean_customers": 570.37,
+      "store_promo_share": 0.45
+    },
+    "62": {
+      "store_mean_sales": 6503.25,
+      "store_mean_customers": 719.25,
+      "store_promo_share": 0.45
+    },
+    "63": {
+      "store_mean_sales": 6925.19,
+      "store_mean_customers": 638.4,
+      "store_promo_share": 0.45
+    },
+    "64": {
+      "store_mean_sales": 10308.05,
+      "store_mean_customers": 791.93,
+      "store_promo_share": 0.45
+    },
+    "65": {
+      "store_mean_sales": 5110.38,
+      "store_mean_customers": 456.4,
+      "store_promo_share": 0.45
+    },
+    "66": {
+      "store_mean_sales": 6100.98,
+      "store_mean_customers": 523.85,
+      "store_promo_share": 0.45
+    },
+    "67": {
+      "store_mean_sales": 7807.87,
+      "store_mean_customers": 798.74,
+      "store_promo_share": 0.45
+    },
+    "68": {
+      "store_mean_sales": 7532.3,
+      "store_mean_customers": 1150.84,
+      "store_promo_share": 0.45
+    },
+    "69": {
+      "store_mean_sales": 9437.44,
+      "store_mean_customers": 1184.53,
+      "store_promo_share": 0.45
+    },
+    "70": {
+      "store_mean_sales": 6600.64,
+      "store_mean_customers": 680.91,
+      "store_promo_share": 0.45
+    },
+    "71": {
+      "store_mean_sales": 9072.24,
+      "store_mean_customers": 749.34,
+      "store_promo_share": 0.45
+    },
+    "72": {
+      "store_mean_sales": 4415.95,
+      "store_mean_customers": 475.81,
+      "store_promo_share": 0.44
+    },
+    "73": {
+      "store_mean_sales": 4574.61,
+      "store_mean_customers": 495.59,
+      "store_promo_share": 0.45
+    },
+    "74": {
+      "store_mean_sales": 6277.04,
+      "store_mean_customers": 858.07,
+      "store_promo_share": 0.45
+    },
+    "75": {
+      "store_mean_sales": 6003.37,
+      "store_mean_customers": 641.12,
+      "store_promo_share": 0.45
+    },
+    "76": {
+      "store_mean_sales": 8987.25,
+      "store_mean_customers": 928.91,
+      "store_promo_share": 0.44
+    },
+    "77": {
+      "store_mean_sales": 7605.92,
+      "store_mean_customers": 663.79,
+      "store_promo_share": 0.45
+    },
+    "78": {
+      "store_mean_sales": 3716.17,
+      "store_mean_customers": 496.43,
+      "store_promo_share": 0.45
+    },
+    "79": {
+      "store_mean_sales": 5457.33,
+      "store_mean_customers": 559.87,
+      "store_promo_share": 0.45
+    },
+    "80": {
+      "store_mean_sales": 7594.42,
+      "store_mean_customers": 577.05,
+      "store_promo_share": 0.45
+    },
+    "81": {
+      "store_mean_sales": 6947.15,
+      "store_mean_customers": 560.45,
+      "store_promo_share": 0.44
+    },
+    "82": {
+      "store_mean_sales": 9014.41,
+      "store_mean_customers": 839.66,
+      "store_promo_share": 0.45
+    },
+    "83": {
+      "store_mean_sales": 3895.6,
+      "store_mean_customers": 347.11,
+      "store_promo_share": 0.45
+    },
+    "84": {
+      "store_mean_sales": 12946.16,
+      "store_mean_customers": 1396.96,
+      "store_promo_share": 0.45
+    },
+    "85": {
+      "store_mean_sales": 7268.34,
+      "store_mean_customers": 1016.7,
+      "store_promo_share": 0.38
+    },
+    "86": {
+      "store_mean_sales": 4706.8,
+      "store_mean_customers": 608.04,
+      "store_promo_share": 0.45
+    },
+    "87": {
+      "store_mean_sales": 5862.26,
+      "store_mean_customers": 737.42,
+      "store_promo_share": 0.45
+    },
+    "88": {
+      "store_mean_sales": 6017.67,
+      "store_mean_customers": 613.84,
+      "store_promo_share": 0.45
+    },
+    "89": {
+      "store_mean_sales": 5957.19,
+      "store_mean_customers": 624.09,
+      "store_promo_share": 0.44
+    },
+    "90": {
+      "store_mean_sales": 8420.08,
+      "store_mean_customers": 1060.04,
+      "store_promo_share": 0.45
+    },
+    "91": {
+      "store_mean_sales": 5605.5,
+      "store_mean_customers": 622.12,
+      "store_promo_share": 0.45
+    },
+    "92": {
+      "store_mean_sales": 5977.87,
+      "store_mean_customers": 547.18,
+      "store_promo_share": 0.45
+    },
+    "93": {
+      "store_mean_sales": 5971.46,
+      "store_mean_customers": 605.68,
+      "store_promo_share": 0.45
+    },
+    "94": {
+      "store_mean_sales": 7105.78,
+      "store_mean_customers": 640.68,
+      "store_promo_share": 0.45
+    },
+    "95": {
+      "store_mean_sales": 7675.7,
+      "store_mean_customers": 848.24,
+      "store_promo_share": 0.45
+    },
+    "96": {
+      "store_mean_sales": 5172.5,
+      "store_mean_customers": 543.5,
+      "store_promo_share": 0.45
+    },
+    "97": {
+      "store_mean_sales": 6690.51,
+      "store_mean_customers": 690.19,
+      "store_promo_share": 0.45
+    },
+    "98": {
+      "store_mean_sales": 5081.91,
+      "store_mean_customers": 451.03,
+      "store_promo_share": 0.45
+    },
+    "99": {
+      "store_mean_sales": 5094.23,
+      "store_mean_customers": 464.02,
+      "store_promo_share": 0.44
+    },
+    "100": {
+      "store_mean_sales": 7947.51,
+      "store_mean_customers": 686.68,
+      "store_promo_share": 0.44
+    },
+    "101": {
+      "store_mean_sales": 7452.55,
+      "store_mean_customers": 778.71,
+      "store_promo_share": 0.45
+    },
+    "102": {
+      "store_mean_sales": 7086.81,
+      "store_mean_customers": 1057.19,
+      "store_promo_share": 0.45
+    },
+    "103": {
+      "store_mean_sales": 4689.32,
+      "store_mean_customers": 421.91,
+      "store_promo_share": 0.44
+    },
+    "104": {
+      "store_mean_sales": 10108.57,
+      "store_mean_customers": 1312.65,
+      "store_promo_share": 0.45
+    },
+    "105": {
+      "store_mean_sales": 4401.73,
+      "store_mean_customers": 511.93,
+      "store_promo_share": 0.45
+    },
+    "106": {
+      "store_mean_sales": 8650.6,
+      "store_mean_customers": 825.84,
+      "store_promo_share": 0.45
+    },
+    "107": {
+      "store_mean_sales": 7319.97,
+      "store_mean_customers": 955.05,
+      "store_promo_share": 0.45
+    },
+    "108": {
+      "store_mean_sales": 10946.18,
+      "store_mean_customers": 845.78,
+      "store_promo_share": 0.44
+    },
+    "109": {
+      "store_mean_sales": 6458.15,
+      "store_mean_customers": 743.08,
+      "store_promo_share": 0.45
+    },
+    "110": {
+      "store_mean_sales": 4523.26,
+      "store_mean_customers": 586.83,
+      "store_promo_share": 0.45
+    },
+    "111": {
+      "store_mean_sales": 6764.61,
+      "store_mean_customers": 598.66,
+      "store_promo_share": 0.45
+    },
+    "112": {
+      "store_mean_sales": 6221.12,
+      "store_mean_customers": 777.35,
+      "store_promo_share": 0.45
+    },
+    "113": {
+      "store_mean_sales": 7292.13,
+      "store_mean_customers": 706.83,
+      "store_promo_share": 0.44
+    },
+    "114": {
+      "store_mean_sales": 5352.63,
+      "store_mean_customers": 610.79,
+      "store_promo_share": 0.45
+    },
+    "115": {
+      "store_mean_sales": 7319.07,
+      "store_mean_customers": 550.19,
+      "store_promo_share": 0.44
+    },
+    "116": {
+      "store_mean_sales": 7304.24,
+      "store_mean_customers": 760.1,
+      "store_promo_share": 0.45
+    },
+    "117": {
+      "store_mean_sales": 3893.92,
+      "store_mean_customers": 494.55,
+      "store_promo_share": 0.45
+    },
+    "118": {
+      "store_mean_sales": 7746.09,
+      "store_mean_customers": 674.34,
+      "store_promo_share": 0.45
+    },
+    "119": {
+      "store_mean_sales": 6008.53,
+      "store_mean_customers": 666.4,
+      "store_promo_share": 0.45
+    },
+    "120": {
+      "store_mean_sales": 7103.21,
+      "store_mean_customers": 638.5,
+      "store_promo_share": 0.45
+    },
+    "121": {
+      "store_mean_sales": 4468.2,
+      "store_mean_customers": 506.93,
+      "store_promo_share": 0.45
+    },
+    "122": {
+      "store_mean_sales": 6376.21,
+      "store_mean_customers": 784.32,
+      "store_promo_share": 0.4
+    },
+    "123": {
+      "store_mean_sales": 8412.04,
+      "store_mean_customers": 961.3,
+      "store_promo_share": 0.45
+    },
+    "124": {
+      "store_mean_sales": 4421.89,
+      "store_mean_customers": 526.37,
+      "store_promo_share": 0.45
+    },
+    "125": {
+      "store_mean_sales": 11831.11,
+      "store_mean_customers": 1576.41,
+      "store_promo_share": 0.45
+    },
+    "126": {
+      "store_mean_sales": 6566.55,
+      "store_mean_customers": 546.85,
+      "store_promo_share": 0.45
+    },
+    "127": {
+      "store_mean_sales": 5226.46,
+      "store_mean_customers": 659.76,
+      "store_promo_share": 0.44
+    },
+    "128": {
+      "store_mean_sales": 7399.27,
+      "store_mean_customers": 591.46,
+      "store_promo_share": 0.45
+    },
+    "129": {
+      "store_mean_sales": 9263.26,
+      "store_mean_customers": 1170.65,
+      "store_promo_share": 0.44
+    },
+    "130": {
+      "store_mean_sales": 5112.1,
+      "store_mean_customers": 574.2,
+      "store_promo_share": 0.45
+    },
+    "131": {
+      "store_mean_sales": 5287.91,
+      "store_mean_customers": 561.26,
+      "store_promo_share": 0.45
+    },
+    "132": {
+      "store_mean_sales": 6196.31,
+      "store_mean_customers": 577.73,
+      "store_promo_share": 0.44
+    },
+    "133": {
+      "store_mean_sales": 6500.9,
+      "store_mean_customers": 764.97,
+      "store_promo_share": 0.45
+    },
+    "134": {
+      "store_mean_sales": 4733.79,
+      "store_mean_customers": 495.54,
+      "store_promo_share": 0.45
+    },
+    "135": {
+      "store_mean_sales": 5937.19,
+      "store_mean_customers": 539.57,
+      "store_promo_share": 0.45
+    },
+    "136": {
+      "store_mean_sales": 5478.07,
+      "store_mean_customers": 424.11,
+      "store_promo_share": 0.44
+    },
+    "137": {
+      "store_mean_sales": 8297.67,
+      "store_mean_customers": 958.53,
+      "store_promo_share": 0.44
+    },
+    "138": {
+      "store_mean_sales": 7313.49,
+      "store_mean_customers": 714.59,
+      "store_promo_share": 0.45
+    },
+    "139": {
+      "store_mean_sales": 6460.62,
+      "store_mean_customers": 513.91,
+      "store_promo_share": 0.44
+    },
+    "140": {
+      "store_mean_sales": 7465.75,
+      "store_mean_customers": 964.38,
+      "store_promo_share": 0.45
+    },
+    "141": {
+      "store_mean_sales": 5539.46,
+      "store_mean_customers": 611.66,
+      "store_promo_share": 0.45
+    },
+    "142": {
+      "store_mean_sales": 4616.39,
+      "store_mean_customers": 571.51,
+      "store_promo_share": 0.45
+    },
+    "143": {
+      "store_mean_sales": 6311.86,
+      "store_mean_customers": 582.91,
+      "store_promo_share": 0.45
+    },
+    "144": {
+      "store_mean_sales": 7728.87,
+      "store_mean_customers": 729.33,
+      "store_promo_share": 0.44
+    },
+    "145": {
+      "store_mean_sales": 8371.31,
+      "store_mean_customers": 1277.76,
+      "store_promo_share": 0.44
+    },
+    "146": {
+      "store_mean_sales": 7795.46,
+      "store_mean_customers": 703.18,
+      "store_promo_share": 0.45
+    },
+    "147": {
+      "store_mean_sales": 8217.49,
+      "store_mean_customers": 883.24,
+      "store_promo_share": 0.45
+    },
+    "148": {
+      "store_mean_sales": 8630.48,
+      "store_mean_customers": 820.39,
+      "store_promo_share": 0.45
+    },
+    "149": {
+      "store_mean_sales": 5564.38,
+      "store_mean_customers": 485.39,
+      "store_promo_share": 0.44
+    },
+    "150": {
+      "store_mean_sales": 8393.32,
+      "store_mean_customers": 820.19,
+      "store_promo_share": 0.45
+    },
+    "151": {
+      "store_mean_sales": 6735.65,
+      "store_mean_customers": 651.33,
+      "store_promo_share": 0.45
+    },
+    "152": {
+      "store_mean_sales": 5544.78,
+      "store_mean_customers": 623.51,
+      "store_promo_share": 0.45
+    },
+    "153": {
+      "store_mean_sales": 7118.13,
+      "store_mean_customers": 638.82,
+      "store_promo_share": 0.45
+    },
+    "154": {
+      "store_mean_sales": 8720.29,
+      "store_mean_customers": 737.49,
+      "store_promo_share": 0.45
+    },
+    "155": {
+      "store_mean_sales": 6900.77,
+      "store_mean_customers": 661.63,
+      "store_promo_share": 0.44
+    },
+    "156": {
+      "store_mean_sales": 6977.49,
+      "store_mean_customers": 714.92,
+      "store_promo_share": 0.45
+    },
+    "157": {
+      "store_mean_sales": 9715.88,
+      "store_mean_customers": 992.79,
+      "store_promo_share": 0.45
+    },
+    "158": {
+      "store_mean_sales": 8145.65,
+      "store_mean_customers": 520.75,
+      "store_promo_share": 0.45
+    },
+    "159": {
+      "store_mean_sales": 7748.92,
+      "store_mean_customers": 696.78,
+      "store_promo_share": 0.44
+    },
+    "160": {
+      "store_mean_sales": 5735.66,
+      "store_mean_customers": 559.98,
+      "store_promo_share": 0.45
+    },
+    "161": {
+      "store_mean_sales": 7251.96,
+      "store_mean_customers": 821.4,
+      "store_promo_share": 0.45
+    },
+    "162": {
+      "store_mean_sales": 7759.85,
+      "store_mean_customers": 555.75,
+      "store_promo_share": 0.45
+    },
+    "163": {
+      "store_mean_sales": 7336.5,
+      "store_mean_customers": 875.01,
+      "store_promo_share": 0.45
+    },
+    "164": {
+      "store_mean_sales": 6181.38,
+      "store_mean_customers": 633.2,
+      "store_promo_share": 0.44
+    },
+    "165": {
+      "store_mean_sales": 4001.89,
+      "store_mean_customers": 423.43,
+      "store_promo_share": 0.44
+    },
+    "166": {
+      "store_mean_sales": 5834.22,
+      "store_mean_customers": 819.56,
+      "store_promo_share": 0.45
+    },
+    "167": {
+      "store_mean_sales": 9290.06,
+      "store_mean_customers": 1056.35,
+      "store_promo_share": 0.45
+    },
+    "168": {
+      "store_mean_sales": 7504.31,
+      "store_mean_customers": 730.86,
+      "store_promo_share": 0.45
+    },
+    "169": {
+      "store_mean_sales": 7290.77,
+      "store_mean_customers": 696.25,
+      "store_promo_share": 0.45
+    },
+    "170": {
+      "store_mean_sales": 5055.53,
+      "store_mean_customers": 548.57,
+      "store_promo_share": 0.45
+    },
+    "171": {
+      "store_mean_sales": 8450.91,
+      "store_mean_customers": 871.69,
+      "store_promo_share": 0.45
+    },
+    "172": {
+      "store_mean_sales": 6980.75,
+      "store_mean_customers": 870.39,
+      "store_promo_share": 0.44
+    },
+    "173": {
+      "store_mean_sales": 8239.41,
+      "store_mean_customers": 1009.48,
+      "store_promo_share": 0.45
+    },
+    "174": {
+      "store_mean_sales": 5920.34,
+      "store_mean_customers": 478.68,
+      "store_promo_share": 0.44
+    },
+    "175": {
+      "store_mean_sales": 5765.02,
+      "store_mean_customers": 690.54,
+      "store_promo_share": 0.45
+    },
+    "176": {
+      "store_mean_sales": 5293.0,
+      "store_mean_customers": 634.98,
+      "store_promo_share": 0.45
+    },
+    "177": {
+      "store_mean_sales": 4008.9,
+      "store_mean_customers": 486.96,
+      "store_promo_share": 0.45
+    },
+    "178": {
+      "store_mean_sales": 10088.82,
+      "store_mean_customers": 926.28,
+      "store_promo_share": 0.45
+    },
+    "179": {
+      "store_mean_sales": 7299.04,
+      "store_mean_customers": 957.78,
+      "store_promo_share": 0.45
+    },
+    "180": {
+      "store_mean_sales": 7217.14,
+      "store_mean_customers": 845.21,
+      "store_promo_share": 0.45
+    },
+    "181": {
+      "store_mean_sales": 6392.56,
+      "store_mean_customers": 671.24,
+      "store_promo_share": 0.44
+    },
+    "182": {
+      "store_mean_sales": 5289.79,
+      "store_mean_customers": 417.45,
+      "store_promo_share": 0.45
+    },
+    "183": {
+      "store_mean_sales": 4753.36,
+      "store_mean_customers": 595.96,
+      "store_promo_share": 0.44
+    },
+    "184": {
+      "store_mean_sales": 6602.48,
+      "store_mean_customers": 598.13,
+      "store_promo_share": 0.45
+    },
+    "185": {
+      "store_mean_sales": 7201.73,
+      "store_mean_customers": 547.97,
+      "store_promo_share": 0.45
+    },
+    "186": {
+      "store_mean_sales": 3768.14,
+      "store_mean_customers": 381.37,
+      "store_promo_share": 0.44
+    },
+    "187": {
+      "store_mean_sales": 6282.17,
+      "store_mean_customers": 777.94,
+      "store_promo_share": 0.45
+    },
+    "188": {
+      "store_mean_sales": 4956.41,
+      "store_mean_customers": 436.29,
+      "store_promo_share": 0.45
+    },
+    "189": {
+      "store_mean_sales": 8780.42,
+      "store_mean_customers": 839.84,
+      "store_promo_share": 0.45
+    },
+    "190": {
+      "store_mean_sales": 7152.34,
+      "store_mean_customers": 653.36,
+      "store_promo_share": 0.44
+    },
+    "191": {
+      "store_mean_sales": 6834.09,
+      "store_mean_customers": 714.32,
+      "store_promo_share": 0.44
+    },
+    "192": {
+      "store_mean_sales": 8738.07,
+      "store_mean_customers": 630.0,
+      "store_promo_share": 0.44
+    },
+    "193": {
+      "store_mean_sales": 5362.9,
+      "store_mean_customers": 783.01,
+      "store_promo_share": 0.45
+    },
+    "194": {
+      "store_mean_sales": 4814.83,
+      "store_mean_customers": 417.3,
+      "store_promo_share": 0.45
+    },
+    "195": {
+      "store_mean_sales": 10718.62,
+      "store_mean_customers": 1303.86,
+      "store_promo_share": 0.45
+    },
+    "196": {
+      "store_mean_sales": 5215.62,
+      "store_mean_customers": 698.49,
+      "store_promo_share": 0.45
+    },
+    "197": {
+      "store_mean_sales": 6849.22,
+      "store_mean_customers": 844.82,
+      "store_promo_share": 0.45
+    },
+    "198": {
+      "store_mean_sales": 2905.05,
+      "store_mean_customers": 339.24,
+      "store_promo_share": 0.45
+    },
+    "199": {
+      "store_mean_sales": 7934.25,
+      "store_mean_customers": 624.21,
+      "store_promo_share": 0.45
+    },
+    "200": {
+      "store_mean_sales": 7735.9,
+      "store_mean_customers": 971.27,
+      "store_promo_share": 0.45
+    },
+    "201": {
+      "store_mean_sales": 5236.61,
+      "store_mean_customers": 444.14,
+      "store_promo_share": 0.45
+    },
+    "202": {
+      "store_mean_sales": 6040.06,
+      "store_mean_customers": 508.05,
+      "store_promo_share": 0.45
+    },
+    "203": {
+      "store_mean_sales": 6764.62,
+      "store_mean_customers": 882.86,
+      "store_promo_share": 0.45
+    },
+    "204": {
+      "store_mean_sales": 5466.54,
+      "store_mean_customers": 524.13,
+      "store_promo_share": 0.44
+    },
+    "205": {
+      "store_mean_sales": 6539.97,
+      "store_mean_customers": 881.31,
+      "store_promo_share": 0.45
+    },
+    "206": {
+      "store_mean_sales": 7130.42,
+      "store_mean_customers": 800.33,
+      "store_promo_share": 0.45
+    },
+    "207": {
+      "store_mean_sales": 11177.59,
+      "store_mean_customers": 1302.81,
+      "store_promo_share": 0.45
+    },
+    "208": {
+      "store_mean_sales": 2925.95,
+      "store_mean_customers": 413.17,
+      "store_promo_share": 0.45
+    },
+    "209": {
+      "store_mean_sales": 5553.85,
+      "store_mean_customers": 574.96,
+      "store_promo_share": 0.4
+    },
+    "210": {
+      "store_mean_sales": 3201.06,
+      "store_mean_customers": 327.3,
+      "store_promo_share": 0.45
+    },
+    "211": {
+      "store_mean_sales": 12939.79,
+      "store_mean_customers": 1484.08,
+      "store_promo_share": 0.45
+    },
+    "212": {
+      "store_mean_sales": 4783.33,
+      "store_mean_customers": 462.58,
+      "store_promo_share": 0.45
+    },
+    "213": {
+      "store_mean_sales": 8108.98,
+      "store_mean_customers": 652.95,
+      "store_promo_share": 0.45
+    },
+    "214": {
+      "store_mean_sales": 9332.48,
+      "store_mean_customers": 718.01,
+      "store_promo_share": 0.45
+    },
+    "215": {
+      "store_mean_sales": 6309.15,
+      "store_mean_customers": 490.75,
+      "store_promo_share": 0.44
+    },
+    "216": {
+      "store_mean_sales": 7253.85,
+      "store_mean_customers": 892.61,
+      "store_promo_share": 0.45
+    },
+    "217": {
+      "store_mean_sales": 4686.29,
+      "store_mean_customers": 642.57,
+      "store_promo_share": 0.45
+    },
+    "218": {
+      "store_mean_sales": 5032.82,
+      "store_mean_customers": 699.41,
+      "store_promo_share": 0.44
+    },
+    "219": {
+      "store_mean_sales": 3135.53,
+      "store_mean_customers": 407.75,
+      "store_promo_share": 0.45
+    },
+    "220": {
+      "store_mean_sales": 4915.42,
+      "store_mean_customers": 647.88,
+      "store_promo_share": 0.45
+    },
+    "221": {
+      "store_mean_sales": 5796.68,
+      "store_mean_customers": 551.72,
+      "store_promo_share": 0.45
+    },
+    "222": {
+      "store_mean_sales": 4982.8,
+      "store_mean_customers": 562.23,
+      "store_promo_share": 0.45
+    },
+    "223": {
+      "store_mean_sales": 7235.9,
+      "store_mean_customers": 740.17,
+      "store_promo_share": 0.45
+    },
+    "224": {
+      "store_mean_sales": 6574.44,
+      "store_mean_customers": 476.27,
+      "store_promo_share": 0.45
+    },
+    "225": {
+      "store_mean_sales": 5180.74,
+      "store_mean_customers": 556.66,
+      "store_promo_share": 0.45
+    },
+    "226": {
+      "store_mean_sales": 7286.9,
+      "store_mean_customers": 705.56,
+      "store_promo_share": 0.45
+    },
+    "227": {
+      "store_mean_sales": 6020.69,
+      "store_mean_customers": 563.5,
+      "store_promo_share": 0.45
+    },
+    "228": {
+      "store_mean_sales": 7929.66,
+      "store_mean_customers": 594.02,
+      "store_promo_share": 0.45
+    },
+    "229": {
+      "store_mean_sales": 8621.7,
+      "store_mean_customers": 734.31,
+      "store_promo_share": 0.45
+    },
+    "230": {
+      "store_mean_sales": 7546.5,
+      "store_mean_customers": 940.43,
+      "store_promo_share": 0.45
+    },
+    "231": {
+      "store_mean_sales": 4750.84,
+      "store_mean_customers": 394.04,
+      "store_promo_share": 0.44
+    },
+    "232": {
+      "store_mean_sales": 3352.31,
+      "store_mean_customers": 302.51,
+      "store_promo_share": 0.45
+    },
+    "233": {
+      "store_mean_sales": 9407.05,
+      "store_mean_customers": 1032.13,
+      "store_promo_share": 0.45
+    },
+    "234": {
+      "store_mean_sales": 11103.96,
+      "store_mean_customers": 1029.56,
+      "store_promo_share": 0.45
+    },
+    "235": {
+      "store_mean_sales": 5960.81,
+      "store_mean_customers": 503.5,
+      "store_promo_share": 0.45
+    },
+    "236": {
+      "store_mean_sales": 7105.03,
+      "store_mean_customers": 864.68,
+      "store_promo_share": 0.45
+    },
+    "237": {
+      "store_mean_sales": 4529.09,
+      "store_mean_customers": 575.02,
+      "store_promo_share": 0.45
+    },
+    "238": {
+      "store_mean_sales": 7696.91,
+      "store_mean_customers": 1106.4,
+      "store_promo_share": 0.45
+    },
+    "239": {
+      "store_mean_sales": 5059.54,
+      "store_mean_customers": 472.28,
+      "store_promo_share": 0.45
+    },
+    "240": {
+      "store_mean_sales": 4811.45,
+      "store_mean_customers": 460.09,
+      "store_promo_share": 0.45
+    },
+    "241": {
+      "store_mean_sales": 6586.45,
+      "store_mean_customers": 707.34,
+      "store_promo_share": 0.45
+    },
+    "242": {
+      "store_mean_sales": 4092.84,
+      "store_mean_customers": 366.26,
+      "store_promo_share": 0.45
+    },
+    "243": {
+      "store_mean_sales": 7088.17,
+      "store_mean_customers": 956.59,
+      "store_promo_share": 0.44
+    },
+    "244": {
+      "store_mean_sales": 5270.03,
+      "store_mean_customers": 542.1,
+      "store_promo_share": 0.45
+    },
+    "245": {
+      "store_mean_sales": 8859.26,
+      "store_mean_customers": 1017.08,
+      "store_promo_share": 0.45
+    },
+    "246": {
+      "store_mean_sales": 7073.77,
+      "store_mean_customers": 938.81,
+      "store_promo_share": 0.45
+    },
+    "247": {
+      "store_mean_sales": 8598.48,
+      "store_mean_customers": 686.65,
+      "store_promo_share": 0.45
+    },
+    "248": {
+      "store_mean_sales": 8382.07,
+      "store_mean_customers": 1116.18,
+      "store_promo_share": 0.45
+    },
+    "249": {
+      "store_mean_sales": 5277.72,
+      "store_mean_customers": 538.3,
+      "store_promo_share": 0.45
+    },
+    "250": {
+      "store_mean_sales": 8446.98,
+      "store_mean_customers": 657.98,
+      "store_promo_share": 0.45
+    },
+    "251": {
+      "store_mean_sales": 19141.94,
+      "store_mean_customers": 2456.39,
+      "store_promo_share": 0.45
+    },
+    "252": {
+      "store_mean_sales": 10624.65,
+      "store_mean_customers": 812.2,
+      "store_promo_share": 0.45
+    },
+    "253": {
+      "store_mean_sales": 5755.11,
+      "store_mean_customers": 692.71,
+      "store_promo_share": 0.45
+    },
+    "254": {
+      "store_mean_sales": 3000.46,
+      "store_mean_customers": 258.85,
+      "store_promo_share": 0.45
+    },
+    "255": {
+      "store_mean_sales": 6265.13,
+      "store_mean_customers": 642.02,
+      "store_promo_share": 0.45
+    },
+    "256": {
+      "store_mean_sales": 9921.17,
+      "store_mean_customers": 1260.79,
+      "store_promo_share": 0.45
+    },
+    "257": {
+      "store_mean_sales": 5353.63,
+      "store_mean_customers": 635.42,
+      "store_promo_share": 0.45
+    },
+    "258": {
+      "store_mean_sales": 5628.11,
+      "store_mean_customers": 492.88,
+      "store_promo_share": 0.44
+    },
+    "259": {
+      "store_mean_sales": 11603.22,
+      "store_mean_customers": 2358.41,
+      "store_promo_share": 0.38
+    },
+    "260": {
+      "store_mean_sales": 6574.2,
+      "store_mean_customers": 913.46,
+      "store_promo_share": 0.45
+    },
+    "261": {
+      "store_mean_sales": 12650.66,
+      "store_mean_customers": 952.94,
+      "store_promo_share": 0.45
+    },
+    "262": {
+      "store_mean_sales": 20698.15,
+      "store_mean_customers": 3402.18,
+      "store_promo_share": 0.38
+    },
+    "263": {
+      "store_mean_sales": 3661.2,
+      "store_mean_customers": 353.03,
+      "store_promo_share": 0.44
+    },
+    "264": {
+      "store_mean_sales": 7263.6,
+      "store_mean_customers": 960.03,
+      "store_promo_share": 0.45
+    },
+    "265": {
+      "store_mean_sales": 4931.92,
+      "store_mean_customers": 502.62,
+      "store_promo_share": 0.45
+    },
+    "266": {
+      "store_mean_sales": 4403.44,
+      "store_mean_customers": 533.31,
+      "store_promo_share": 0.45
+    },
+    "267": {
+      "store_mean_sales": 9282.61,
+      "store_mean_customers": 1125.63,
+      "store_promo_share": 0.45
+    },
+    "268": {
+      "store_mean_sales": 4887.64,
+      "store_mean_customers": 599.27,
+      "store_promo_share": 0.45
+    },
+    "269": {
+      "store_mean_sales": 9417.25,
+      "store_mean_customers": 1241.87,
+      "store_promo_share": 0.45
+    },
+    "270": {
+      "store_mean_sales": 9253.98,
+      "store_mean_customers": 1202.63,
+      "store_promo_share": 0.45
+    },
+    "271": {
+      "store_mean_sales": 7846.91,
+      "store_mean_customers": 794.42,
+      "store_promo_share": 0.45
+    },
+    "272": {
+      "store_mean_sales": 6238.05,
+      "store_mean_customers": 630.76,
+      "store_promo_share": 0.45
+    },
+    "273": {
+      "store_mean_sales": 7027.72,
+      "store_mean_customers": 703.9,
+      "store_promo_share": 0.45
+    },
+    "274": {
+      "store_mean_sales": 3980.44,
+      "store_mean_customers": 977.32,
+      "store_promo_share": 0.38
+    },
+    "275": {
+      "store_mean_sales": 7485.53,
+      "store_mean_customers": 754.63,
+      "store_promo_share": 0.44
+    },
+    "276": {
+      "store_mean_sales": 4114.55,
+      "store_mean_customers": 523.61,
+      "store_promo_share": 0.45
+    },
+    "277": {
+      "store_mean_sales": 6461.51,
+      "store_mean_customers": 536.49,
+      "store_promo_share": 0.44
+    },
+    "278": {
+      "store_mean_sales": 7137.49,
+      "store_mean_customers": 793.97,
+      "store_promo_share": 0.45
+    },
+    "279": {
+      "store_mean_sales": 8810.32,
+      "store_mean_customers": 665.05,
+      "store_promo_share": 0.44
+    },
+    "280": {
+      "store_mean_sales": 6261.19,
+      "store_mean_customers": 521.32,
+      "store_promo_share": 0.45
+    },
+    "281": {
+      "store_mean_sales": 5846.2,
+      "store_mean_customers": 549.74,
+      "store_promo_share": 0.45
+    },
+    "282": {
+      "store_mean_sales": 4404.84,
+      "store_mean_customers": 641.71,
+      "store_promo_share": 0.45
+    },
+    "283": {
+      "store_mean_sales": 7066.37,
+      "store_mean_customers": 717.43,
+      "store_promo_share": 0.44
+    },
+    "284": {
+      "store_mean_sales": 5405.14,
+      "store_mean_customers": 450.45,
+      "store_promo_share": 0.44
+    },
+    "285": {
+      "store_mean_sales": 5134.69,
+      "store_mean_customers": 469.45,
+      "store_promo_share": 0.45
+    },
+    "286": {
+      "store_mean_sales": 4991.36,
+      "store_mean_customers": 435.3,
+      "store_promo_share": 0.45
+    },
+    "287": {
+      "store_mean_sales": 8137.94,
+      "store_mean_customers": 819.61,
+      "store_promo_share": 0.44
+    },
+    "288": {
+      "store_mean_sales": 5633.86,
+      "store_mean_customers": 423.32,
+      "store_promo_share": 0.44
+    },
+    "289": {
+      "store_mean_sales": 6343.44,
+      "store_mean_customers": 555.19,
+      "store_promo_share": 0.45
+    },
+    "290": {
+      "store_mean_sales": 7014.83,
+      "store_mean_customers": 685.35,
+      "store_promo_share": 0.45
+    },
+    "291": {
+      "store_mean_sales": 8033.81,
+      "store_mean_customers": 843.1,
+      "store_promo_share": 0.45
+    },
+    "292": {
+      "store_mean_sales": 5733.87,
+      "store_mean_customers": 708.09,
+      "store_promo_share": 0.45
+    },
+    "293": {
+      "store_mean_sales": 6267.34,
+      "store_mean_customers": 818.37,
+      "store_promo_share": 0.45
+    },
+    "294": {
+      "store_mean_sales": 5744.46,
+      "store_mean_customers": 765.32,
+      "store_promo_share": 0.45
+    },
+    "295": {
+      "store_mean_sales": 5239.86,
+      "store_mean_customers": 665.45,
+      "store_promo_share": 0.45
+    },
+    "296": {
+      "store_mean_sales": 6962.6,
+      "store_mean_customers": 756.14,
+      "store_promo_share": 0.45
+    },
+    "297": {
+      "store_mean_sales": 6980.63,
+      "store_mean_customers": 720.44,
+      "store_promo_share": 0.45
+    },
+    "298": {
+      "store_mean_sales": 8387.3,
+      "store_mean_customers": 691.6,
+      "store_promo_share": 0.44
+    },
+    "299": {
+      "store_mean_sales": 6125.87,
+      "store_mean_customers": 671.93,
+      "store_promo_share": 0.4
+    },
+    "300": {
+      "store_mean_sales": 7047.52,
+      "store_mean_customers": 876.37,
+      "store_promo_share": 0.45
+    },
+    "301": {
+      "store_mean_sales": 5541.28,
+      "store_mean_customers": 597.91,
+      "store_promo_share": 0.45
+    },
+    "302": {
+      "store_mean_sales": 3737.78,
+      "store_mean_customers": 323.71,
+      "store_promo_share": 0.45
+    },
+    "303": {
+      "store_mean_sales": 6189.65,
+      "store_mean_customers": 675.62,
+      "store_promo_share": 0.44
+    },
+    "304": {
+      "store_mean_sales": 7084.93,
+      "store_mean_customers": 1058.58,
+      "store_promo_share": 0.45
+    },
+    "305": {
+      "store_mean_sales": 5299.06,
+      "store_mean_customers": 504.41,
+      "store_promo_share": 0.45
+    },
+    "306": {
+      "store_mean_sales": 4345.89,
+      "store_mean_customers": 466.5,
+      "store_promo_share": 0.44
+    },
+    "307": {
+      "store_mean_sales": 2706.01,
+      "store_mean_customers": 308.2,
+      "store_promo_share": 0.45
+    },
+    "308": {
+      "store_mean_sales": 9383.34,
+      "store_mean_customers": 942.77,
+      "store_promo_share": 0.45
+    },
+    "309": {
+      "store_mean_sales": 6981.8,
+      "store_mean_customers": 593.0,
+      "store_promo_share": 0.45
+    },
+    "310": {
+      "store_mean_sales": 8209.8,
+      "store_mean_customers": 699.57,
+      "store_promo_share": 0.39
+    },
+    "311": {
+      "store_mean_sales": 6623.22,
+      "store_mean_customers": 788.74,
+      "store_promo_share": 0.45
+    },
+    "312": {
+      "store_mean_sales": 5568.03,
+      "store_mean_customers": 539.15,
+      "store_promo_share": 0.45
+    },
+    "313": {
+      "store_mean_sales": 7075.92,
+      "store_mean_customers": 708.96,
+      "store_promo_share": 0.45
+    },
+    "314": {
+      "store_mean_sales": 5147.82,
+      "store_mean_customers": 573.55,
+      "store_promo_share": 0.45
+    },
+    "315": {
+      "store_mean_sales": 4243.11,
+      "store_mean_customers": 449.52,
+      "store_promo_share": 0.45
+    },
+    "316": {
+      "store_mean_sales": 9840.82,
+      "store_mean_customers": 903.55,
+      "store_promo_share": 0.45
+    },
+    "317": {
+      "store_mean_sales": 5360.1,
+      "store_mean_customers": 579.52,
+      "store_promo_share": 0.44
+    },
+    "318": {
+      "store_mean_sales": 7535.98,
+      "store_mean_customers": 660.33,
+      "store_promo_share": 0.45
+    },
+    "319": {
+      "store_mean_sales": 7804.35,
+      "store_mean_customers": 848.1,
+      "store_promo_share": 0.45
+    },
+    "320": {
+      "store_mean_sales": 14816.34,
+      "store_mean_customers": 2064.61,
+      "store_promo_share": 0.45
+    },
+    "321": {
+      "store_mean_sales": 5948.83,
+      "store_mean_customers": 586.11,
+      "store_promo_share": 0.45
+    },
+    "322": {
+      "store_mean_sales": 5012.93,
+      "store_mean_customers": 548.62,
+      "store_promo_share": 0.45
+    },
+    "323": {
+      "store_mean_sales": 7349.39,
+      "store_mean_customers": 620.89,
+      "store_promo_share": 0.45
+    },
+    "324": {
+      "store_mean_sales": 5713.66,
+      "store_mean_customers": 725.96,
+      "store_promo_share": 0.45
+    },
+    "325": {
+      "store_mean_sales": 6508.72,
+      "store_mean_customers": 676.77,
+      "store_promo_share": 0.45
+    },
+    "326": {
+      "store_mean_sales": 4978.26,
+      "store_mean_customers": 417.69,
+      "store_promo_share": 0.45
+    },
+    "327": {
+      "store_mean_sales": 7733.11,
+      "store_mean_customers": 932.44,
+      "store_promo_share": 0.45
+    },
+    "328": {
+      "store_mean_sales": 4434.54,
+      "store_mean_customers": 522.25,
+      "store_promo_share": 0.45
+    },
+    "329": {
+      "store_mean_sales": 6919.46,
+      "store_mean_customers": 622.42,
+      "store_promo_share": 0.45
+    },
+    "330": {
+      "store_mean_sales": 4177.55,
+      "store_mean_customers": 450.15,
+      "store_promo_share": 0.45
+    },
+    "331": {
+      "store_mean_sales": 6188.99,
+      "store_mean_customers": 825.71,
+      "store_promo_share": 0.45
+    },
+    "332": {
+      "store_mean_sales": 3736.98,
+      "store_mean_customers": 503.27,
+      "store_promo_share": 0.45
+    },
+    "333": {
+      "store_mean_sales": 9754.75,
+      "store_mean_customers": 1268.21,
+      "store_promo_share": 0.45
+    },
+    "334": {
+      "store_mean_sales": 5446.74,
+      "store_mean_customers": 565.48,
+      "store_promo_share": 0.45
+    },
+    "335": {
+      "store_mean_sales": 13295.43,
+      "store_mean_customers": 2390.83,
+      "store_promo_share": 0.38
+    },
+    "336": {
+      "store_mean_sales": 13927.74,
+      "store_mean_customers": 1965.24,
+      "store_promo_share": 0.45
+    },
+    "337": {
+      "store_mean_sales": 5029.37,
+      "store_mean_customers": 383.13,
+      "store_promo_share": 0.45
+    },
+    "338": {
+      "store_mean_sales": 7236.2,
+      "store_mean_customers": 627.42,
+      "store_promo_share": 0.45
+    },
+    "339": {
+      "store_mean_sales": 5136.14,
+      "store_mean_customers": 680.83,
+      "store_promo_share": 0.45
+    },
+    "340": {
+      "store_mean_sales": 6467.03,
+      "store_mean_customers": 715.97,
+      "store_promo_share": 0.45
+    },
+    "341": {
+      "store_mean_sales": 5506.45,
+      "store_mean_customers": 751.51,
+      "store_promo_share": 0.45
+    },
+    "342": {
+      "store_mean_sales": 11074.3,
+      "store_mean_customers": 850.8,
+      "store_promo_share": 0.44
+    },
+    "343": {
+      "store_mean_sales": 7172.22,
+      "store_mean_customers": 702.74,
+      "store_promo_share": 0.45
+    },
+    "344": {
+      "store_mean_sales": 8426.43,
+      "store_mean_customers": 1135.62,
+      "store_promo_share": 0.45
+    },
+    "345": {
+      "store_mean_sales": 4572.89,
+      "store_mean_customers": 495.54,
+      "store_promo_share": 0.44
+    },
+    "346": {
+      "store_mean_sales": 6791.83,
+      "store_mean_customers": 618.9,
+      "store_promo_share": 0.45
+    },
+    "347": {
+      "store_mean_sales": 4775.48,
+      "store_mean_customers": 385.23,
+      "store_promo_share": 0.45
+    },
+    "348": {
+      "store_mean_sales": 8781.93,
+      "store_mean_customers": 734.1,
+      "store_promo_share": 0.44
+    },
+    "349": {
+      "store_mean_sales": 8132.96,
+      "store_mean_customers": 829.0,
+      "store_promo_share": 0.45
+    },
+    "350": {
+      "store_mean_sales": 7006.49,
+      "store_mean_customers": 529.84,
+      "store_promo_share": 0.45
+    },
+    "351": {
+      "store_mean_sales": 6042.09,
+      "store_mean_customers": 520.23,
+      "store_promo_share": 0.45
+    },
+    "352": {
+      "store_mean_sales": 6687.82,
+      "store_mean_customers": 637.58,
+      "store_promo_share": 0.45
+    },
+    "353": {
+      "store_mean_sales": 5593.03,
+      "store_mean_customers": 1435.76,
+      "store_promo_share": 0.38
+    },
+    "354": {
+      "store_mean_sales": 8388.69,
+      "store_mean_customers": 707.06,
+      "store_promo_share": 0.45
+    },
+    "355": {
+      "store_mean_sales": 9145.1,
+      "store_mean_customers": 1102.92,
+      "store_promo_share": 0.45
+    },
+    "356": {
+      "store_mean_sales": 5678.56,
+      "store_mean_customers": 434.24,
+      "store_promo_share": 0.45
+    },
+    "357": {
+      "store_mean_sales": 7793.07,
+      "store_mean_customers": 1018.68,
+      "store_promo_share": 0.45
+    },
+    "358": {
+      "store_mean_sales": 10331.97,
+      "store_mean_customers": 1127.91,
+      "store_promo_share": 0.45
+    },
+    "359": {
+      "store_mean_sales": 6862.11,
+      "store_mean_customers": 613.51,
+      "store_promo_share": 0.45
+    },
+    "360": {
+      "store_mean_sales": 6936.78,
+      "store_mean_customers": 757.93,
+      "store_promo_share": 0.45
+    },
+    "361": {
+      "store_mean_sales": 6264.65,
+      "store_mean_customers": 639.33,
+      "store_promo_share": 0.45
+    },
+    "362": {
+      "store_mean_sales": 9372.63,
+      "store_mean_customers": 1150.51,
+      "store_promo_share": 0.45
+    },
+    "363": {
+      "store_mean_sales": 7119.67,
+      "store_mean_customers": 936.83,
+      "store_promo_share": 0.45
+    },
+    "364": {
+      "store_mean_sales": 4523.78,
+      "store_mean_customers": 564.51,
+      "store_promo_share": 0.45
+    },
+    "365": {
+      "store_mean_sales": 5426.3,
+      "store_mean_customers": 588.3,
+      "store_promo_share": 0.44
+    },
+    "366": {
+      "store_mean_sales": 6206.48,
+      "store_mean_customers": 602.66,
+      "store_promo_share": 0.45
+    },
+    "367": {
+      "store_mean_sales": 5240.49,
+      "store_mean_customers": 542.7,
+      "store_promo_share": 0.45
+    },
+    "368": {
+      "store_mean_sales": 9657.89,
+      "store_mean_customers": 712.43,
+      "store_promo_share": 0.45
+    },
+    "369": {
+      "store_mean_sales": 6873.67,
+      "store_mean_customers": 578.49,
+      "store_promo_share": 0.45
+    },
+    "370": {
+      "store_mean_sales": 7632.5,
+      "store_mean_customers": 636.92,
+      "store_promo_share": 0.45
+    },
+    "371": {
+      "store_mean_sales": 6897.98,
+      "store_mean_customers": 545.75,
+      "store_promo_share": 0.45
+    },
+    "372": {
+      "store_mean_sales": 8765.35,
+      "store_mean_customers": 760.95,
+      "store_promo_share": 0.45
+    },
+    "373": {
+      "store_mean_sales": 4522.76,
+      "store_mean_customers": 316.5,
+      "store_promo_share": 0.45
+    },
+    "374": {
+      "store_mean_sales": 7002.89,
+      "store_mean_customers": 830.9,
+      "store_promo_share": 0.45
+    },
+    "375": {
+      "store_mean_sales": 9160.49,
+      "store_mean_customers": 759.42,
+      "store_promo_share": 0.45
+    },
+    "376": {
+      "store_mean_sales": 8476.67,
+      "store_mean_customers": 954.23,
+      "store_promo_share": 0.45
+    },
+    "377": {
+      "store_mean_sales": 7789.21,
+      "store_mean_customers": 969.14,
+      "store_promo_share": 0.45
+    },
+    "378": {
+      "store_mean_sales": 6297.57,
+      "store_mean_customers": 968.06,
+      "store_promo_share": 0.45
+    },
+    "379": {
+      "store_mean_sales": 3891.67,
+      "store_mean_customers": 467.72,
+      "store_promo_share": 0.45
+    },
+    "380": {
+      "store_mean_sales": 14472.8,
+      "store_mean_customers": 1386.07,
+      "store_promo_share": 0.45
+    },
+    "381": {
+      "store_mean_sales": 9000.38,
+      "store_mean_customers": 967.66,
+      "store_promo_share": 0.45
+    },
+    "382": {
+      "store_mean_sales": 7989.31,
+      "store_mean_customers": 652.06,
+      "store_promo_share": 0.45
+    },
+    "383": {
+      "store_mean_sales": 17312.42,
+      "store_mean_customers": 2210.97,
+      "store_promo_share": 0.45
+    },
+    "384": {
+      "store_mean_sales": 8852.62,
+      "store_mean_customers": 998.62,
+      "store_promo_share": 0.45
+    },
+    "385": {
+      "store_mean_sales": 7355.63,
+      "store_mean_customers": 656.1,
+      "store_promo_share": 0.44
+    },
+    "386": {
+      "store_mean_sales": 8077.76,
+      "store_mean_customers": 649.64,
+      "store_promo_share": 0.45
+    },
+    "387": {
+      "store_mean_sales": 9375.0,
+      "store_mean_customers": 1202.61,
+      "store_promo_share": 0.45
+    },
+    "388": {
+      "store_mean_sales": 10269.34,
+      "store_mean_customers": 1100.84,
+      "store_promo_share": 0.45
+    },
+    "389": {
+      "store_mean_sales": 10299.89,
+      "store_mean_customers": 1265.14,
+      "store_promo_share": 0.45
+    },
+    "390": {
+      "store_mean_sales": 11555.29,
+      "store_mean_customers": 1069.15,
+      "store_promo_share": 0.45
+    },
+    "391": {
+      "store_mean_sales": 5750.14,
+      "store_mean_customers": 695.23,
+      "store_promo_share": 0.45
+    },
+    "392": {
+      "store_mean_sales": 7291.27,
+      "store_mean_customers": 720.63,
+      "store_promo_share": 0.45
+    },
+    "393": {
+      "store_mean_sales": 5898.53,
+      "store_mean_customers": 588.42,
+      "store_promo_share": 0.45
+    },
+    "394": {
+      "store_mean_sales": 8330.95,
+      "store_mean_customers": 661.04,
+      "store_promo_share": 0.45
+    },
+    "395": {
+      "store_mean_sales": 3995.45,
+      "store_mean_customers": 522.02,
+      "store_promo_share": 0.45
+    },
+    "396": {
+      "store_mean_sales": 10216.2,
+      "store_mean_customers": 1080.47,
+      "store_promo_share": 0.45
+    },
+    "397": {
+      "store_mean_sales": 5557.02,
+      "store_mean_customers": 751.24,
+      "store_promo_share": 0.45
+    },
+    "398": {
+      "store_mean_sales": 5490.91,
+      "store_mean_customers": 615.48,
+      "store_promo_share": 0.45
+    },
+    "399": {
+      "store_mean_sales": 5530.35,
+      "store_mean_customers": 564.67,
+      "store_promo_share": 0.44
+    },
+    "400": {
+      "store_mean_sales": 8752.46,
+      "store_mean_customers": 1202.82,
+      "store_promo_share": 0.45
+    },
+    "401": {
+      "store_mean_sales": 7005.89,
+      "store_mean_customers": 647.17,
+      "store_promo_share": 0.45
+    },
+    "402": {
+      "store_mean_sales": 5856.88,
+      "store_mean_customers": 616.9,
+      "store_promo_share": 0.45
+    },
+    "403": {
+      "store_mean_sales": 7461.59,
+      "store_mean_customers": 738.06,
+      "store_promo_share": 0.45
+    },
+    "404": {
+      "store_mean_sales": 4763.74,
+      "store_mean_customers": 570.64,
+      "store_promo_share": 0.44
+    },
+    "405": {
+      "store_mean_sales": 4521.02,
+      "store_mean_customers": 489.32,
+      "store_promo_share": 0.45
+    },
+    "406": {
+      "store_mean_sales": 6046.28,
+      "store_mean_customers": 470.74,
+      "store_promo_share": 0.45
+    },
+    "407": {
+      "store_mean_sales": 3859.16,
+      "store_mean_customers": 312.95,
+      "store_promo_share": 0.44
+    },
+    "408": {
+      "store_mean_sales": 4708.96,
+      "store_mean_customers": 464.8,
+      "store_promo_share": 0.45
+    },
+    "409": {
+      "store_mean_sales": 5485.48,
+      "store_mean_customers": 542.09,
+      "store_promo_share": 0.45
+    },
+    "410": {
+      "store_mean_sales": 6447.4,
+      "store_mean_customers": 805.32,
+      "store_promo_share": 0.45
+    },
+    "411": {
+      "store_mean_sales": 9108.99,
+      "store_mean_customers": 700.4,
+      "store_promo_share": 0.45
+    },
+    "412": {
+      "store_mean_sales": 9072.77,
+      "store_mean_customers": 643.19,
+      "store_promo_share": 0.44
+    },
+    "413": {
+      "store_mean_sales": 7052.19,
+      "store_mean_customers": 889.5,
+      "store_promo_share": 0.44
+    },
+    "414": {
+      "store_mean_sales": 6405.86,
+      "store_mean_customers": 483.43,
+      "store_promo_share": 0.45
+    },
+    "415": {
+      "store_mean_sales": 6221.94,
+      "store_mean_customers": 520.88,
+      "store_promo_share": 0.45
+    },
+    "416": {
+      "store_mean_sales": 10992.46,
+      "store_mean_customers": 1400.49,
+      "store_promo_share": 0.45
+    },
+    "417": {
+      "store_mean_sales": 7673.25,
+      "store_mean_customers": 810.61,
+      "store_promo_share": 0.45
+    },
+    "418": {
+      "store_mean_sales": 5278.78,
+      "store_mean_customers": 552.68,
+      "store_promo_share": 0.45
+    },
+    "419": {
+      "store_mean_sales": 5319.02,
+      "store_mean_customers": 854.88,
+      "store_promo_share": 0.45
+    },
+    "420": {
+      "store_mean_sales": 4500.57,
+      "store_mean_customers": 400.0,
+      "store_promo_share": 0.44
+    },
+    "421": {
+      "store_mean_sales": 9559.32,
+      "store_mean_customers": 1015.84,
+      "store_promo_share": 0.45
+    },
+    "422": {
+      "store_mean_sales": 4568.29,
+      "store_mean_customers": 466.23,
+      "store_promo_share": 0.45
+    },
+    "423": {
+      "store_mean_sales": 10768.18,
+      "store_mean_customers": 1875.32,
+      "store_promo_share": 0.38
+    },
+    "424": {
+      "store_mean_sales": 6904.12,
+      "store_mean_customers": 772.59,
+      "store_promo_share": 0.45
+    },
+    "425": {
+      "store_mean_sales": 3240.15,
+      "store_mean_customers": 435.45,
+      "store_promo_share": 0.45
+    },
+    "426": {
+      "store_mean_sales": 5077.54,
+      "store_mean_customers": 635.74,
+      "store_promo_share": 0.45
+    },
+    "427": {
+      "store_mean_sales": 7647.73,
+      "store_mean_customers": 773.32,
+      "store_promo_share": 0.44
+    },
+    "428": {
+      "store_mean_sales": 6258.49,
+      "store_mean_customers": 525.56,
+      "store_promo_share": 0.44
+    },
+    "429": {
+      "store_mean_sales": 5322.34,
+      "store_mean_customers": 430.09,
+      "store_promo_share": 0.44
+    },
+    "430": {
+      "store_mean_sales": 8615.89,
+      "store_mean_customers": 699.45,
+      "store_promo_share": 0.44
+    },
+    "431": {
+      "store_mean_sales": 9512.92,
+      "store_mean_customers": 1005.46,
+      "store_promo_share": 0.45
+    },
+    "432": {
+      "store_mean_sales": 10949.42,
+      "store_mean_customers": 1551.59,
+      "store_promo_share": 0.45
+    },
+    "433": {
+      "store_mean_sales": 5346.68,
+      "store_mean_customers": 614.8,
+      "store_promo_share": 0.41
+    },
+    "434": {
+      "store_mean_sales": 9880.63,
+      "store_mean_customers": 743.36,
+      "store_promo_share": 0.44
+    },
+    "435": {
+      "store_mean_sales": 3291.97,
+      "store_mean_customers": 386.05,
+      "store_promo_share": 0.45
+    },
+    "436": {
+      "store_mean_sales": 5511.08,
+      "store_mean_customers": 617.92,
+      "store_promo_share": 0.45
+    },
+    "437": {
+      "store_mean_sales": 7370.0,
+      "store_mean_customers": 728.4,
+      "store_promo_share": 0.45
+    },
+    "438": {
+      "store_mean_sales": 5127.67,
+      "store_mean_customers": 523.25,
+      "store_promo_share": 0.45
+    },
+    "439": {
+      "store_mean_sales": 7314.2,
+      "store_mean_customers": 888.98,
+      "store_promo_share": 0.45
+    },
+    "440": {
+      "store_mean_sales": 5142.34,
+      "store_mean_customers": 588.73,
+      "store_promo_share": 0.45
+    },
+    "441": {
+      "store_mean_sales": 6316.21,
+      "store_mean_customers": 699.84,
+      "store_promo_share": 0.45
+    },
+    "442": {
+      "store_mean_sales": 4366.79,
+      "store_mean_customers": 460.96,
+      "store_promo_share": 0.45
+    },
+    "443": {
+      "store_mean_sales": 5253.49,
+      "store_mean_customers": 490.29,
+      "store_promo_share": 0.45
+    },
+    "444": {
+      "store_mean_sales": 12212.87,
+      "store_mean_customers": 1428.92,
+      "store_promo_share": 0.45
+    },
+    "445": {
+      "store_mean_sales": 8595.64,
+      "store_mean_customers": 1356.28,
+      "store_promo_share": 0.45
+    },
+    "446": {
+      "store_mean_sales": 4950.37,
+      "store_mean_customers": 639.35,
+      "store_promo_share": 0.45
+    },
+    "447": {
+      "store_mean_sales": 5305.78,
+      "store_mean_customers": 620.2,
+      "store_promo_share": 0.45
+    },
+    "448": {
+      "store_mean_sales": 8490.48,
+      "store_mean_customers": 744.36,
+      "store_promo_share": 0.45
+    },
+    "449": {
+      "store_mean_sales": 11289.16,
+      "store_mean_customers": 1541.35,
+      "store_promo_share": 0.45
+    },
+    "450": {
+      "store_mean_sales": 8763.63,
+      "store_mean_customers": 1090.67,
+      "store_promo_share": 0.45
+    },
+    "451": {
+      "store_mean_sales": 5424.42,
+      "store_mean_customers": 458.95,
+      "store_promo_share": 0.45
+    },
+    "452": {
+      "store_mean_sales": 5164.56,
+      "store_mean_customers": 479.88,
+      "store_promo_share": 0.45
+    },
+    "453": {
+      "store_mean_sales": 7643.47,
+      "store_mean_customers": 898.83,
+      "store_promo_share": 0.4
+    },
+    "454": {
+      "store_mean_sales": 5785.75,
+      "store_mean_customers": 707.83,
+      "store_promo_share": 0.45
+    },
+    "455": {
+      "store_mean_sales": 7331.42,
+      "store_mean_customers": 462.12,
+      "store_promo_share": 0.45
+    },
+    "456": {
+      "store_mean_sales": 6210.43,
+      "store_mean_customers": 899.18,
+      "store_promo_share": 0.45
+    },
+    "457": {
+      "store_mean_sales": 4791.85,
+      "store_mean_customers": 429.39,
+      "store_promo_share": 0.44
+    },
+    "458": {
+      "store_mean_sales": 7572.28,
+      "store_mean_customers": 703.14,
+      "store_promo_share": 0.45
+    },
+    "459": {
+      "store_mean_sales": 9175.3,
+      "store_mean_customers": 1132.65,
+      "store_promo_share": 0.45
+    },
+    "460": {
+      "store_mean_sales": 3728.52,
+      "store_mean_customers": 343.55,
+      "store_promo_share": 0.45
+    },
+    "461": {
+      "store_mean_sales": 4846.94,
+      "store_mean_customers": 477.44,
+      "store_promo_share": 0.45
+    },
+    "462": {
+      "store_mean_sales": 4849.26,
+      "store_mean_customers": 608.76,
+      "store_promo_share": 0.45
+    },
+    "463": {
+      "store_mean_sales": 6104.9,
+      "store_mean_customers": 973.43,
+      "store_promo_share": 0.45
+    },
+    "464": {
+      "store_mean_sales": 10643.43,
+      "store_mean_customers": 1309.33,
+      "store_promo_share": 0.45
+    },
+    "465": {
+      "store_mean_sales": 7740.25,
+      "store_mean_customers": 604.39,
+      "store_promo_share": 0.45
+    },
+    "466": {
+      "store_mean_sales": 7719.53,
+      "store_mean_customers": 759.2,
+      "store_promo_share": 0.45
+    },
+    "467": {
+      "store_mean_sales": 13481.44,
+      "store_mean_customers": 1618.34,
+      "store_promo_share": 0.45
+    },
+    "468": {
+      "store_mean_sales": 6684.35,
+      "store_mean_customers": 757.83,
+      "store_promo_share": 0.45
+    },
+    "469": {
+      "store_mean_sales": 11921.81,
+      "store_mean_customers": 1526.3,
+      "store_promo_share": 0.45
+    },
+    "470": {
+      "store_mean_sales": 13176.96,
+      "store_mean_customers": 1786.92,
+      "store_promo_share": 0.45
+    },
+    "471": {
+      "store_mean_sales": 7109.65,
+      "store_mean_customers": 591.05,
+      "store_promo_share": 0.44
+    },
+    "472": {
+      "store_mean_sales": 5200.03,
+      "store_mean_customers": 694.59,
+      "store_promo_share": 0.45
+    },
+    "473": {
+      "store_mean_sales": 3565.16,
+      "store_mean_customers": 489.49,
+      "store_promo_share": 0.45
+    },
+    "474": {
+      "store_mean_sales": 7533.7,
+      "store_mean_customers": 739.07,
+      "store_promo_share": 0.45
+    },
+    "475": {
+      "store_mean_sales": 6489.42,
+      "store_mean_customers": 985.89,
+      "store_promo_share": 0.45
+    },
+    "476": {
+      "store_mean_sales": 5848.04,
+      "store_mean_customers": 651.3,
+      "store_promo_share": 0.45
+    },
+    "477": {
+      "store_mean_sales": 6192.43,
+      "store_mean_customers": 449.5,
+      "store_promo_share": 0.44
+    },
+    "478": {
+      "store_mean_sales": 6807.91,
+      "store_mean_customers": 700.91,
+      "store_promo_share": 0.45
+    },
+    "479": {
+      "store_mean_sales": 11223.27,
+      "store_mean_customers": 1329.79,
+      "store_promo_share": 0.45
+    },
+    "480": {
+      "store_mean_sales": 4947.27,
+      "store_mean_customers": 625.32,
+      "store_promo_share": 0.45
+    },
+    "481": {
+      "store_mean_sales": 5119.86,
+      "store_mean_customers": 474.84,
+      "store_promo_share": 0.45
+    },
+    "482": {
+      "store_mean_sales": 8368.71,
+      "store_mean_customers": 926.69,
+      "store_promo_share": 0.45
+    },
+    "483": {
+      "store_mean_sales": 4957.09,
+      "store_mean_customers": 651.96,
+      "store_promo_share": 0.45
+    },
+    "484": {
+      "store_mean_sales": 7711.12,
+      "store_mean_customers": 741.02,
+      "store_promo_share": 0.45
+    },
+    "485": {
+      "store_mean_sales": 4833.93,
+      "store_mean_customers": 418.81,
+      "store_promo_share": 0.44
+    },
+    "486": {
+      "store_mean_sales": 4262.04,
+      "store_mean_customers": 521.43,
+      "store_promo_share": 0.45
+    },
+    "487": {
+      "store_mean_sales": 6984.56,
+      "store_mean_customers": 677.21,
+      "store_promo_share": 0.45
+    },
+    "488": {
+      "store_mean_sales": 3684.52,
+      "store_mean_customers": 388.71,
+      "store_promo_share": 0.45
+    },
+    "489": {
+      "store_mean_sales": 7292.1,
+      "store_mean_customers": 650.2,
+      "store_promo_share": 0.45
+    },
+    "490": {
+      "store_mean_sales": 8257.62,
+      "store_mean_customers": 1065.54,
+      "store_promo_share": 0.44
+    },
+    "491": {
+      "store_mean_sales": 6732.65,
+      "store_mean_customers": 527.2,
+      "store_promo_share": 0.45
+    },
+    "492": {
+      "store_mean_sales": 7854.99,
+      "store_mean_customers": 1157.29,
+      "store_promo_share": 0.44
+    },
+    "493": {
+      "store_mean_sales": 8267.25,
+      "store_mean_customers": 808.76,
+      "store_promo_share": 0.45
+    },
+    "494": {
+      "store_mean_sales": 7648.83,
+      "store_mean_customers": 1081.86,
+      "store_promo_share": 0.38
+    },
+    "495": {
+      "store_mean_sales": 5130.65,
+      "store_mean_customers": 393.65,
+      "store_promo_share": 0.45
+    },
+    "496": {
+      "store_mean_sales": 7730.33,
+      "store_mean_customers": 832.85,
+      "store_promo_share": 0.45
+    },
+    "497": {
+      "store_mean_sales": 9078.43,
+      "store_mean_customers": 1120.32,
+      "store_promo_share": 0.45
+    },
+    "498": {
+      "store_mean_sales": 6997.08,
+      "store_mean_customers": 885.49,
+      "store_promo_share": 0.44
+    },
+    "499": {
+      "store_mean_sales": 5132.48,
+      "store_mean_customers": 736.63,
+      "store_promo_share": 0.45
+    },
+    "500": {
+      "store_mean_sales": 5286.64,
+      "store_mean_customers": 391.57,
+      "store_promo_share": 0.44
+    },
+    "501": {
+      "store_mean_sales": 5410.92,
+      "store_mean_customers": 591.66,
+      "store_promo_share": 0.44
+    },
+    "502": {
+      "store_mean_sales": 10851.56,
+      "store_mean_customers": 1525.08,
+      "store_promo_share": 0.45
+    },
+    "503": {
+      "store_mean_sales": 6679.24,
+      "store_mean_customers": 470.5,
+      "store_promo_share": 0.45
+    },
+    "504": {
+      "store_mean_sales": 6664.89,
+      "store_mean_customers": 955.27,
+      "store_promo_share": 0.45
+    },
+    "505": {
+      "store_mean_sales": 4772.48,
+      "store_mean_customers": 594.22,
+      "store_promo_share": 0.45
+    },
+    "506": {
+      "store_mean_sales": 7607.26,
+      "store_mean_customers": 845.96,
+      "store_promo_share": 0.45
+    },
+    "507": {
+      "store_mean_sales": 8452.69,
+      "store_mean_customers": 665.58,
+      "store_promo_share": 0.45
+    },
+    "508": {
+      "store_mean_sales": 6737.93,
+      "store_mean_customers": 662.41,
+      "store_promo_share": 0.45
+    },
+    "509": {
+      "store_mean_sales": 6124.82,
+      "store_mean_customers": 519.79,
+      "store_promo_share": 0.45
+    },
+    "510": {
+      "store_mean_sales": 8196.99,
+      "store_mean_customers": 846.25,
+      "store_promo_share": 0.45
+    },
+    "511": {
+      "store_mean_sales": 5655.65,
+      "store_mean_customers": 812.06,
+      "store_promo_share": 0.45
+    },
+    "512": {
+      "store_mean_sales": 5442.57,
+      "store_mean_customers": 1272.58,
+      "store_promo_share": 0.38
+    },
+    "513": {
+      "store_mean_sales": 18236.15,
+      "store_mean_customers": 2105.3,
+      "store_promo_share": 0.45
+    },
+    "514": {
+      "store_mean_sales": 5742.82,
+      "store_mean_customers": 603.55,
+      "store_promo_share": 0.44
+    },
+    "515": {
+      "store_mean_sales": 9060.07,
+      "store_mean_customers": 740.46,
+      "store_promo_share": 0.45
+    },
+    "516": {
+      "store_mean_sales": 5878.25,
+      "store_mean_customers": 763.39,
+      "store_promo_share": 0.45
+    },
+    "517": {
+      "store_mean_sales": 5943.02,
+      "store_mean_customers": 650.8,
+      "store_promo_share": 0.45
+    },
+    "518": {
+      "store_mean_sales": 5851.96,
+      "store_mean_customers": 504.9,
+      "store_promo_share": 0.44
+    },
+    "519": {
+      "store_mean_sales": 5300.34,
+      "store_mean_customers": 560.28,
+      "store_promo_share": 0.45
+    },
+    "520": {
+      "store_mean_sales": 3848.76,
+      "store_mean_customers": 411.56,
+      "store_promo_share": 0.45
+    },
+    "521": {
+      "store_mean_sales": 5174.78,
+      "store_mean_customers": 426.53,
+      "store_promo_share": 0.45
+    },
+    "522": {
+      "store_mean_sales": 8177.65,
+      "store_mean_customers": 630.89,
+      "store_promo_share": 0.44
+    },
+    "523": {
+      "store_mean_sales": 15636.35,
+      "store_mean_customers": 1796.13,
+      "store_promo_share": 0.45
+    },
+    "524": {
+      "store_mean_sales": 7709.32,
+      "store_mean_customers": 820.03,
+      "store_promo_share": 0.4
+    },
+    "525": {
+      "store_mean_sales": 10278.89,
+      "store_mean_customers": 880.78,
+      "store_promo_share": 0.45
+    },
+    "526": {
+      "store_mean_sales": 10639.1,
+      "store_mean_customers": 1461.05,
+      "store_promo_share": 0.45
+    },
+    "527": {
+      "store_mean_sales": 10731.24,
+      "store_mean_customers": 1003.27,
+      "store_promo_share": 0.45
+    },
+    "528": {
+      "store_mean_sales": 10701.65,
+      "store_mean_customers": 957.8,
+      "store_promo_share": 0.45
+    },
+    "529": {
+      "store_mean_sales": 7799.99,
+      "store_mean_customers": 760.61,
+      "store_promo_share": 0.45
+    },
+    "530": {
+      "store_mean_sales": 4521.0,
+      "store_mean_customers": 730.76,
+      "store_promo_share": 0.39
+    },
+    "531": {
+      "store_mean_sales": 4892.58,
+      "store_mean_customers": 601.4,
+      "store_promo_share": 0.45
+    },
+    "532": {
+      "store_mean_sales": 10899.19,
+      "store_mean_customers": 1281.28,
+      "store_promo_share": 0.45
+    },
+    "533": {
+      "store_mean_sales": 9597.94,
+      "store_mean_customers": 898.97,
+      "store_promo_share": 0.45
+    },
+    "534": {
+      "store_mean_sales": 7502.7,
+      "store_mean_customers": 570.36,
+      "store_promo_share": 0.44
+    },
+    "535": {
+      "store_mean_sales": 8116.01,
+      "store_mean_customers": 924.9,
+      "store_promo_share": 0.45
+    },
+    "536": {
+      "store_mean_sales": 8335.0,
+      "store_mean_customers": 887.72,
+      "store_promo_share": 0.45
+    },
+    "537": {
+      "store_mean_sales": 5550.43,
+      "store_mean_customers": 602.39,
+      "store_promo_share": 0.45
+    },
+    "538": {
+      "store_mean_sales": 3855.95,
+      "store_mean_customers": 568.13,
+      "store_promo_share": 0.45
+    },
+    "539": {
+      "store_mean_sales": 11287.44,
+      "store_mean_customers": 1142.85,
+      "store_promo_share": 0.44
+    },
+    "540": {
+      "store_mean_sales": 5552.46,
+      "store_mean_customers": 386.09,
+      "store_promo_share": 0.44
+    },
+    "541": {
+      "store_mean_sales": 6717.18,
+      "store_mean_customers": 859.47,
+      "store_promo_share": 0.45
+    },
+    "542": {
+      "store_mean_sales": 6253.28,
+      "store_mean_customers": 533.28,
+      "store_promo_share": 0.44
+    },
+    "543": {
+      "store_mean_sales": 2796.07,
+      "store_mean_customers": 240.85,
+      "store_promo_share": 0.45
+    },
+    "544": {
+      "store_mean_sales": 14133.62,
+      "store_mean_customers": 1854.06,
+      "store_promo_share": 0.45
+    },
+    "545": {
+      "store_mean_sales": 10615.47,
+      "store_mean_customers": 1029.95,
+      "store_promo_share": 0.45
+    },
+    "546": {
+      "store_mean_sales": 13627.57,
+      "store_mean_customers": 1616.62,
+      "store_promo_share": 0.45
+    },
+    "547": {
+      "store_mean_sales": 5717.67,
+      "store_mean_customers": 439.96,
+      "store_promo_share": 0.44
+    },
+    "548": {
+      "store_mean_sales": 5078.6,
+      "store_mean_customers": 402.22,
+      "store_promo_share": 0.45
+    },
+    "549": {
+      "store_mean_sales": 4634.75,
+      "store_mean_customers": 547.51,
+      "store_promo_share": 0.45
+    },
+    "550": {
+      "store_mean_sales": 6009.73,
+      "store_mean_customers": 500.84,
+      "store_promo_share": 0.45
+    },
+    "551": {
+      "store_mean_sales": 6553.7,
+      "store_mean_customers": 988.36,
+      "store_promo_share": 0.45
+    },
+    "552": {
+      "store_mean_sales": 7720.77,
+      "store_mean_customers": 691.26,
+      "store_promo_share": 0.45
+    },
+    "553": {
+      "store_mean_sales": 7013.33,
+      "store_mean_customers": 637.75,
+      "store_promo_share": 0.45
+    },
+    "554": {
+      "store_mean_sales": 4425.52,
+      "store_mean_customers": 539.4,
+      "store_promo_share": 0.45
+    },
+    "555": {
+      "store_mean_sales": 5191.69,
+      "store_mean_customers": 481.97,
+      "store_promo_share": 0.44
+    },
+    "556": {
+      "store_mean_sales": 7181.3,
+      "store_mean_customers": 832.46,
+      "store_promo_share": 0.45
+    },
+    "557": {
+      "store_mean_sales": 4400.68,
+      "store_mean_customers": 680.21,
+      "store_promo_share": 0.45
+    },
+    "558": {
+      "store_mean_sales": 3235.91,
+      "store_mean_customers": 453.66,
+      "store_promo_share": 0.45
+    },
+    "559": {
+      "store_mean_sales": 5883.16,
+      "store_mean_customers": 751.97,
+      "store_promo_share": 0.45
+    },
+    "560": {
+      "store_mean_sales": 13558.25,
+      "store_mean_customers": 1639.18,
+      "store_promo_share": 0.45
+    },
+    "561": {
+      "store_mean_sales": 6913.12,
+      "store_mean_customers": 684.65,
+      "store_promo_share": 0.45
+    },
+    "562": {
+      "store_mean_sales": 18000.01,
+      "store_mean_customers": 3108.53,
+      "store_promo_share": 0.38
+    },
+    "563": {
+      "store_mean_sales": 5574.81,
+      "store_mean_customers": 711.89,
+      "store_promo_share": 0.45
+    },
+    "564": {
+      "store_mean_sales": 5503.51,
+      "store_mean_customers": 487.7,
+      "store_promo_share": 0.45
+    },
+    "565": {
+      "store_mean_sales": 6643.27,
+      "store_mean_customers": 795.02,
+      "store_promo_share": 0.45
+    },
+    "566": {
+      "store_mean_sales": 4876.91,
+      "store_mean_customers": 544.27,
+      "store_promo_share": 0.45
+    },
+    "567": {
+      "store_mean_sales": 5256.84,
+      "store_mean_customers": 674.91,
+      "store_promo_share": 0.45
+    },
+    "568": {
+      "store_mean_sales": 4852.3,
+      "store_mean_customers": 413.08,
+      "store_promo_share": 0.45
+    },
+    "569": {
+      "store_mean_sales": 4520.88,
+      "store_mean_customers": 653.43,
+      "store_promo_share": 0.45
+    },
+    "570": {
+      "store_mean_sales": 4565.36,
+      "store_mean_customers": 666.15,
+      "store_promo_share": 0.45
+    },
+    "571": {
+      "store_mean_sales": 7699.48,
+      "store_mean_customers": 574.44,
+      "store_promo_share": 0.44
+    },
+    "572": {
+      "store_mean_sales": 6887.83,
+      "store_mean_customers": 572.95,
+      "store_promo_share": 0.45
+    },
+    "573": {
+      "store_mean_sales": 3977.05,
+      "store_mean_customers": 336.23,
+      "store_promo_share": 0.44
+    },
+    "574": {
+      "store_mean_sales": 8869.63,
+      "store_mean_customers": 666.73,
+      "store_promo_share": 0.45
+    },
+    "575": {
+      "store_mean_sales": 5375.95,
+      "store_mean_customers": 494.37,
+      "store_promo_share": 0.44
+    },
+    "576": {
+      "store_mean_sales": 6997.43,
+      "store_mean_customers": 968.34,
+      "store_promo_share": 0.45
+    },
+    "577": {
+      "store_mean_sales": 4957.24,
+      "store_mean_customers": 585.49,
+      "store_promo_share": 0.45
+    },
+    "578": {
+      "store_mean_sales": 8053.44,
+      "store_mean_customers": 763.16,
+      "store_promo_share": 0.39
+    },
+    "579": {
+      "store_mean_sales": 8322.65,
+      "store_mean_customers": 916.37,
+      "store_promo_share": 0.45
+    },
+    "580": {
+      "store_mean_sales": 10223.61,
+      "store_mean_customers": 1605.58,
+      "store_promo_share": 0.45
+    },
+    "581": {
+      "store_mean_sales": 5349.39,
+      "store_mean_customers": 590.47,
+      "store_promo_share": 0.45
+    },
+    "582": {
+      "store_mean_sales": 7063.92,
+      "store_mean_customers": 867.94,
+      "store_promo_share": 0.45
+    },
+    "583": {
+      "store_mean_sales": 4315.38,
+      "store_mean_customers": 450.4,
+      "store_promo_share": 0.45
+    },
+    "584": {
+      "store_mean_sales": 4723.64,
+      "store_mean_customers": 433.33,
+      "store_promo_share": 0.45
+    },
+    "585": {
+      "store_mean_sales": 5710.34,
+      "store_mean_customers": 869.87,
+      "store_promo_share": 0.45
+    },
+    "586": {
+      "store_mean_sales": 15132.74,
+      "store_mean_customers": 2363.48,
+      "store_promo_share": 0.45
+    },
+    "587": {
+      "store_mean_sales": 9587.14,
+      "store_mean_customers": 683.77,
+      "store_promo_share": 0.44
+    },
+    "588": {
+      "store_mean_sales": 6141.1,
+      "store_mean_customers": 661.5,
+      "store_promo_share": 0.45
+    },
+    "589": {
+      "store_mean_sales": 4652.65,
+      "store_mean_customers": 493.17,
+      "store_promo_share": 0.45
+    },
+    "590": {
+      "store_mean_sales": 4967.21,
+      "store_mean_customers": 391.44,
+      "store_promo_share": 0.45
+    },
+    "591": {
+      "store_mean_sales": 5692.82,
+      "store_mean_customers": 498.89,
+      "store_promo_share": 0.45
+    },
+    "592": {
+      "store_mean_sales": 4457.48,
+      "store_mean_customers": 572.59,
+      "store_promo_share": 0.45
+    },
+    "593": {
+      "store_mean_sales": 9497.4,
+      "store_mean_customers": 1231.69,
+      "store_promo_share": 0.45
+    },
+    "594": {
+      "store_mean_sales": 4148.6,
+      "store_mean_customers": 456.21,
+      "store_promo_share": 0.45
+    },
+    "595": {
+      "store_mean_sales": 15053.42,
+      "store_mean_customers": 1769.94,
+      "store_promo_share": 0.45
+    },
+    "596": {
+      "store_mean_sales": 4481.09,
+      "store_mean_customers": 694.31,
+      "store_promo_share": 0.45
+    },
+    "597": {
+      "store_mean_sales": 5073.71,
+      "store_mean_customers": 727.01,
+      "store_promo_share": 0.45
+    },
+    "598": {
+      "store_mean_sales": 5903.35,
+      "store_mean_customers": 730.64,
+      "store_promo_share": 0.44
+    },
+    "599": {
+      "store_mean_sales": 9765.94,
+      "store_mean_customers": 877.6,
+      "store_promo_share": 0.45
+    },
+    "600": {
+      "store_mean_sales": 6967.03,
+      "store_mean_customers": 618.73,
+      "store_promo_share": 0.45
+    },
+    "601": {
+      "store_mean_sales": 4873.78,
+      "store_mean_customers": 395.13,
+      "store_promo_share": 0.45
+    },
+    "602": {
+      "store_mean_sales": 6295.83,
+      "store_mean_customers": 615.23,
+      "store_promo_share": 0.45
+    },
+    "603": {
+      "store_mean_sales": 6915.82,
+      "store_mean_customers": 942.71,
+      "store_promo_share": 0.45
+    },
+    "604": {
+      "store_mean_sales": 8029.71,
+      "store_mean_customers": 597.56,
+      "store_promo_share": 0.44
+    },
+    "605": {
+      "store_mean_sales": 7000.63,
+      "store_mean_customers": 508.51,
+      "store_promo_share": 0.45
+    },
+    "606": {
+      "store_mean_sales": 5848.58,
+      "store_mean_customers": 623.07,
+      "store_promo_share": 0.45
+    },
+    "607": {
+      "store_mean_sales": 3914.76,
+      "store_mean_customers": 414.69,
+      "store_promo_share": 0.45
+    },
+    "608": {
+      "store_mean_sales": 9315.98,
+      "store_mean_customers": 944.19,
+      "store_promo_share": 0.45
+    },
+    "609": {
+      "store_mean_sales": 4630.85,
+      "store_mean_customers": 504.6,
+      "store_promo_share": 0.45
+    },
+    "610": {
+      "store_mean_sales": 4207.41,
+      "store_mean_customers": 522.52,
+      "store_promo_share": 0.45
+    },
+    "611": {
+      "store_mean_sales": 5777.33,
+      "store_mean_customers": 490.7,
+      "store_promo_share": 0.44
+    },
+    "612": {
+      "store_mean_sales": 6836.24,
+      "store_mean_customers": 426.29,
+      "store_promo_share": 0.44
+    },
+    "613": {
+      "store_mean_sales": 6761.33,
+      "store_mean_customers": 1006.27,
+      "store_promo_share": 0.45
+    },
+    "614": {
+      "store_mean_sales": 6590.35,
+      "store_mean_customers": 941.22,
+      "store_promo_share": 0.45
+    },
+    "615": {
+      "store_mean_sales": 9738.54,
+      "store_mean_customers": 1244.16,
+      "store_promo_share": 0.45
+    },
+    "616": {
+      "store_mean_sales": 8508.05,
+      "store_mean_customers": 833.36,
+      "store_promo_share": 0.45
+    },
+    "617": {
+      "store_mean_sales": 6348.87,
+      "store_mean_customers": 575.16,
+      "store_promo_share": 0.45
+    },
+    "618": {
+      "store_mean_sales": 6794.35,
+      "store_mean_customers": 503.7,
+      "store_promo_share": 0.45
+    },
+    "619": {
+      "store_mean_sales": 4297.01,
+      "store_mean_customers": 429.66,
+      "store_promo_share": 0.44
+    },
+    "620": {
+      "store_mean_sales": 7702.74,
+      "store_mean_customers": 705.35,
+      "store_promo_share": 0.44
+    },
+    "621": {
+      "store_mean_sales": 5915.06,
+      "store_mean_customers": 808.91,
+      "store_promo_share": 0.45
+    },
+    "622": {
+      "store_mean_sales": 4307.72,
+      "store_mean_customers": 430.28,
+      "store_promo_share": 0.45
+    },
+    "623": {
+      "store_mean_sales": 7171.4,
+      "store_mean_customers": 837.46,
+      "store_promo_share": 0.45
+    },
+    "624": {
+      "store_mean_sales": 7033.14,
+      "store_mean_customers": 685.7,
+      "store_promo_share": 0.45
+    },
+    "625": {
+      "store_mean_sales": 6301.26,
+      "store_mean_customers": 618.31,
+      "store_promo_share": 0.45
+    },
+    "626": {
+      "store_mean_sales": 9382.23,
+      "store_mean_customers": 831.52,
+      "store_promo_share": 0.45
+    },
+    "627": {
+      "store_mean_sales": 5946.92,
+      "store_mean_customers": 613.76,
+      "store_promo_share": 0.45
+    },
+    "628": {
+      "store_mean_sales": 6234.68,
+      "store_mean_customers": 764.23,
+      "store_promo_share": 0.45
+    },
+    "629": {
+      "store_mean_sales": 7741.24,
+      "store_mean_customers": 687.82,
+      "store_promo_share": 0.44
+    },
+    "630": {
+      "store_mean_sales": 6989.47,
+      "store_mean_customers": 799.1,
+      "store_promo_share": 0.45
+    },
+    "631": {
+      "store_mean_sales": 5388.61,
+      "store_mean_customers": 638.5,
+      "store_promo_share": 0.45
+    },
+    "632": {
+      "store_mean_sales": 7000.48,
+      "store_mean_customers": 902.06,
+      "store_promo_share": 0.45
+    },
+    "633": {
+      "store_mean_sales": 7210.46,
+      "store_mean_customers": 550.99,
+      "store_promo_share": 0.44
+    },
+    "634": {
+      "store_mean_sales": 6712.26,
+      "store_mean_customers": 652.05,
+      "store_promo_share": 0.45
+    },
+    "635": {
+      "store_mean_sales": 5908.88,
+      "store_mean_customers": 597.89,
+      "store_promo_share": 0.45
+    },
+    "636": {
+      "store_mean_sales": 5876.97,
+      "store_mean_customers": 712.78,
+      "store_promo_share": 0.44
+    },
+    "637": {
+      "store_mean_sales": 8668.11,
+      "store_mean_customers": 690.71,
+      "store_promo_share": 0.44
+    },
+    "638": {
+      "store_mean_sales": 5992.28,
+      "store_mean_customers": 507.08,
+      "store_promo_share": 0.44
+    },
+    "639": {
+      "store_mean_sales": 4758.3,
+      "store_mean_customers": 488.89,
+      "store_promo_share": 0.45
+    },
+    "640": {
+      "store_mean_sales": 11513.74,
+      "store_mean_customers": 880.98,
+      "store_promo_share": 0.45
+    },
+    "641": {
+      "store_mean_sales": 5794.93,
+      "store_mean_customers": 542.67,
+      "store_promo_share": 0.45
+    },
+    "642": {
+      "store_mean_sales": 3674.17,
+      "store_mean_customers": 483.02,
+      "store_promo_share": 0.45
+    },
+    "643": {
+      "store_mean_sales": 8007.5,
+      "store_mean_customers": 1024.1,
+      "store_promo_share": 0.45
+    },
+    "644": {
+      "store_mean_sales": 9375.36,
+      "store_mean_customers": 1033.31,
+      "store_promo_share": 0.44
+    },
+    "645": {
+      "store_mean_sales": 10730.0,
+      "store_mean_customers": 1331.07,
+      "store_promo_share": 0.45
+    },
+    "646": {
+      "store_mean_sales": 5021.08,
+      "store_mean_customers": 706.95,
+      "store_promo_share": 0.44
+    },
+    "647": {
+      "store_mean_sales": 5763.18,
+      "store_mean_customers": 678.23,
+      "store_promo_share": 0.45
+    },
+    "648": {
+      "store_mean_sales": 6582.93,
+      "store_mean_customers": 613.18,
+      "store_promo_share": 0.45
+    },
+    "649": {
+      "store_mean_sales": 3687.21,
+      "store_mean_customers": 388.06,
+      "store_promo_share": 0.45
+    },
+    "650": {
+      "store_mean_sales": 6392.32,
+      "store_mean_customers": 665.89,
+      "store_promo_share": 0.44
+    },
+    "651": {
+      "store_mean_sales": 7633.39,
+      "store_mean_customers": 952.73,
+      "store_promo_share": 0.45
+    },
+    "652": {
+      "store_mean_sales": 6626.39,
+      "store_mean_customers": 681.06,
+      "store_promo_share": 0.45
+    },
+    "653": {
+      "store_mean_sales": 5920.92,
+      "store_mean_customers": 502.23,
+      "store_promo_share": 0.45
+    },
+    "654": {
+      "store_mean_sales": 6466.12,
+      "store_mean_customers": 685.96,
+      "store_promo_share": 0.45
+    },
+    "655": {
+      "store_mean_sales": 8004.49,
+      "store_mean_customers": 687.4,
+      "store_promo_share": 0.45
+    },
+    "656": {
+      "store_mean_sales": 3241.44,
+      "store_mean_customers": 379.36,
+      "store_promo_share": 0.45
+    },
+    "657": {
+      "store_mean_sales": 6080.42,
+      "store_mean_customers": 772.58,
+      "store_promo_share": 0.45
+    },
+    "658": {
+      "store_mean_sales": 6073.68,
+      "store_mean_customers": 600.94,
+      "store_promo_share": 0.45
+    },
+    "659": {
+      "store_mean_sales": 5657.47,
+      "store_mean_customers": 686.64,
+      "store_promo_share": 0.45
+    },
+    "660": {
+      "store_mean_sales": 4568.7,
+      "store_mean_customers": 494.44,
+      "store_promo_share": 0.44
+    },
+    "661": {
+      "store_mean_sales": 7165.13,
+      "store_mean_customers": 590.84,
+      "store_promo_share": 0.45
+    },
+    "662": {
+      "store_mean_sales": 8462.68,
+      "store_mean_customers": 773.7,
+      "store_promo_share": 0.45
+    },
+    "663": {
+      "store_mean_sales": 4716.95,
+      "store_mean_customers": 646.45,
+      "store_promo_share": 0.45
+    },
+    "664": {
+      "store_mean_sales": 4932.37,
+      "store_mean_customers": 601.99,
+      "store_promo_share": 0.45
+    },
+    "665": {
+      "store_mean_sales": 8241.68,
+      "store_mean_customers": 1263.98,
+      "store_promo_share": 0.45
+    },
+    "666": {
+      "store_mean_sales": 6993.7,
+      "store_mean_customers": 653.95,
+      "store_promo_share": 0.45
+    },
+    "667": {
+      "store_mean_sales": 8791.52,
+      "store_mean_customers": 794.89,
+      "store_promo_share": 0.45
+    },
+    "668": {
+      "store_mean_sales": 8943.03,
+      "store_mean_customers": 1160.06,
+      "store_promo_share": 0.45
+    },
+    "669": {
+      "store_mean_sales": 4476.54,
+      "store_mean_customers": 391.51,
+      "store_promo_share": 0.44
+    },
+    "670": {
+      "store_mean_sales": 6580.47,
+      "store_mean_customers": 700.58,
+      "store_promo_share": 0.44
+    },
+    "671": {
+      "store_mean_sales": 5860.65,
+      "store_mean_customers": 589.27,
+      "store_promo_share": 0.44
+    },
+    "672": {
+      "store_mean_sales": 8858.21,
+      "store_mean_customers": 1396.81,
+      "store_promo_share": 0.45
+    },
+    "673": {
+      "store_mean_sales": 7075.44,
+      "store_mean_customers": 580.6,
+      "store_promo_share": 0.45
+    },
+    "674": {
+      "store_mean_sales": 8222.87,
+      "store_mean_customers": 1019.59,
+      "store_promo_share": 0.45
+    },
+    "675": {
+      "store_mean_sales": 4308.76,
+      "store_mean_customers": 451.87,
+      "store_promo_share": 0.45
+    },
+    "676": {
+      "store_mean_sales": 7599.0,
+      "store_mean_customers": 1668.24,
+      "store_promo_share": 0.38
+    },
+    "677": {
+      "store_mean_sales": 7997.01,
+      "store_mean_customers": 642.93,
+      "store_promo_share": 0.44
+    },
+    "678": {
+      "store_mean_sales": 7290.38,
+      "store_mean_customers": 826.76,
+      "store_promo_share": 0.45
+    },
+    "679": {
+      "store_mean_sales": 9953.39,
+      "store_mean_customers": 1063.97,
+      "store_promo_share": 0.45
+    },
+    "680": {
+      "store_mean_sales": 5203.03,
+      "store_mean_customers": 793.41,
+      "store_promo_share": 0.45
+    },
+    "681": {
+      "store_mean_sales": 3541.59,
+      "store_mean_customers": 486.89,
+      "store_promo_share": 0.45
+    },
+    "682": {
+      "store_mean_sales": 11198.7,
+      "store_mean_customers": 1757.79,
+      "store_promo_share": 0.38
+    },
+    "683": {
+      "store_mean_sales": 9205.77,
+      "store_mean_customers": 882.08,
+      "store_promo_share": 0.45
+    },
+    "684": {
+      "store_mean_sales": 7633.99,
+      "store_mean_customers": 614.37,
+      "store_promo_share": 0.44
+    },
+    "685": {
+      "store_mean_sales": 6684.72,
+      "store_mean_customers": 617.39,
+      "store_promo_share": 0.45
+    },
+    "686": {
+      "store_mean_sales": 6256.51,
+      "store_mean_customers": 755.82,
+      "store_promo_share": 0.45
+    },
+    "687": {
+      "store_mean_sales": 8335.29,
+      "store_mean_customers": 734.44,
+      "store_promo_share": 0.45
+    },
+    "688": {
+      "store_mean_sales": 3617.02,
+      "store_mean_customers": 364.95,
+      "store_promo_share": 0.45
+    },
+    "689": {
+      "store_mean_sales": 7067.3,
+      "store_mean_customers": 715.63,
+      "store_promo_share": 0.45
+    },
+    "690": {
+      "store_mean_sales": 5598.4,
+      "store_mean_customers": 794.27,
+      "store_promo_share": 0.45
+    },
+    "691": {
+      "store_mean_sales": 8387.71,
+      "store_mean_customers": 623.99,
+      "store_promo_share": 0.45
+    },
+    "692": {
+      "store_mean_sales": 6594.11,
+      "store_mean_customers": 800.58,
+      "store_promo_share": 0.45
+    },
+    "693": {
+      "store_mean_sales": 6609.29,
+      "store_mean_customers": 495.14,
+      "store_promo_share": 0.45
+    },
+    "694": {
+      "store_mean_sales": 8018.67,
+      "store_mean_customers": 776.01,
+      "store_promo_share": 0.44
+    },
+    "695": {
+      "store_mean_sales": 5379.42,
+      "store_mean_customers": 515.54,
+      "store_promo_share": 0.45
+    },
+    "696": {
+      "store_mean_sales": 7780.41,
+      "store_mean_customers": 994.76,
+      "store_promo_share": 0.45
+    },
+    "697": {
+      "store_mean_sales": 10645.54,
+      "store_mean_customers": 1007.0,
+      "store_promo_share": 0.45
+    },
+    "698": {
+      "store_mean_sales": 15500.77,
+      "store_mean_customers": 1935.34,
+      "store_promo_share": 0.45
+    },
+    "699": {
+      "store_mean_sales": 8360.14,
+      "store_mean_customers": 984.56,
+      "store_promo_share": 0.44
+    },
+    "700": {
+      "store_mean_sales": 4346.07,
+      "store_mean_customers": 526.91,
+      "store_promo_share": 0.44
+    },
+    "701": {
+      "store_mean_sales": 5773.29,
+      "store_mean_customers": 631.22,
+      "store_promo_share": 0.44
+    },
+    "702": {
+      "store_mean_sales": 4382.51,
+      "store_mean_customers": 347.5,
+      "store_promo_share": 0.44
+    },
+    "703": {
+      "store_mean_sales": 3299.0,
+      "store_mean_customers": 353.96,
+      "store_promo_share": 0.45
+    },
+    "704": {
+      "store_mean_sales": 10365.66,
+      "store_mean_customers": 1076.4,
+      "store_promo_share": 0.45
+    },
+    "705": {
+      "store_mean_sales": 7975.0,
+      "store_mean_customers": 963.86,
+      "store_promo_share": 0.45
+    },
+    "706": {
+      "store_mean_sales": 5738.96,
+      "store_mean_customers": 524.92,
+      "store_promo_share": 0.44
+    },
+    "707": {
+      "store_mean_sales": 8312.18,
+      "store_mean_customers": 915.76,
+      "store_promo_share": 0.45
+    },
+    "708": {
+      "store_mean_sales": 4500.02,
+      "store_mean_customers": 469.73,
+      "store_promo_share": 0.45
+    },
+    "709": {
+      "store_mean_sales": 9868.51,
+      "store_mean_customers": 1295.31,
+      "store_promo_share": 0.45
+    },
+    "710": {
+      "store_mean_sales": 4535.54,
+      "store_mean_customers": 373.38,
+      "store_promo_share": 0.44
+    },
+    "711": {
+      "store_mean_sales": 6993.19,
+      "store_mean_customers": 515.7,
+      "store_promo_share": 0.44
+    },
+    "712": {
+      "store_mean_sales": 6446.34,
+      "store_mean_customers": 575.78,
+      "store_promo_share": 0.44
+    },
+    "713": {
+      "store_mean_sales": 10801.69,
+      "store_mean_customers": 1326.16,
+      "store_promo_share": 0.45
+    },
+    "714": {
+      "store_mean_sales": 4511.32,
+      "store_mean_customers": 329.19,
+      "store_promo_share": 0.45
+    },
+    "715": {
+      "store_mean_sales": 6501.88,
+      "store_mean_customers": 677.32,
+      "store_promo_share": 0.45
+    },
+    "716": {
+      "store_mean_sales": 5720.09,
+      "store_mean_customers": 454.81,
+      "store_promo_share": 0.44
+    },
+    "717": {
+      "store_mean_sales": 5565.52,
+      "store_mean_customers": 561.77,
+      "store_promo_share": 0.45
+    },
+    "718": {
+      "store_mean_sales": 7943.34,
+      "store_mean_customers": 859.18,
+      "store_promo_share": 0.45
+    },
+    "719": {
+      "store_mean_sales": 5388.99,
+      "store_mean_customers": 456.19,
+      "store_promo_share": 0.44
+    },
+    "720": {
+      "store_mean_sales": 7159.53,
+      "store_mean_customers": 718.76,
+      "store_promo_share": 0.45
+    },
+    "721": {
+      "store_mean_sales": 7671.16,
+      "store_mean_customers": 758.77,
+      "store_promo_share": 0.45
+    },
+    "722": {
+      "store_mean_sales": 9955.74,
+      "store_mean_customers": 1600.12,
+      "store_promo_share": 0.45
+    },
+    "723": {
+      "store_mean_sales": 6973.4,
+      "store_mean_customers": 564.08,
+      "store_promo_share": 0.45
+    },
+    "724": {
+      "store_mean_sales": 6813.59,
+      "store_mean_customers": 701.36,
+      "store_promo_share": 0.45
+    },
+    "725": {
+      "store_mean_sales": 5740.29,
+      "store_mean_customers": 595.96,
+      "store_promo_share": 0.45
+    },
+    "726": {
+      "store_mean_sales": 11053.15,
+      "store_mean_customers": 1067.03,
+      "store_promo_share": 0.45
+    },
+    "727": {
+      "store_mean_sales": 4519.4,
+      "store_mean_customers": 452.71,
+      "store_promo_share": 0.45
+    },
+    "728": {
+      "store_mean_sales": 5233.61,
+      "store_mean_customers": 458.1,
+      "store_promo_share": 0.45
+    },
+    "729": {
+      "store_mean_sales": 10538.49,
+      "store_mean_customers": 1084.9,
+      "store_promo_share": 0.45
+    },
+    "730": {
+      "store_mean_sales": 8101.02,
+      "store_mean_customers": 992.28,
+      "store_promo_share": 0.45
+    },
+    "731": {
+      "store_mean_sales": 9263.17,
+      "store_mean_customers": 955.77,
+      "store_promo_share": 0.45
+    },
+    "732": {
+      "store_mean_sales": 5692.41,
+      "store_mean_customers": 648.28,
+      "store_promo_share": 0.4
+    },
+    "733": {
+      "store_mean_sales": 14945.23,
+      "store_mean_customers": 3403.45,
+      "store_promo_share": 0.38
+    },
+    "734": {
+      "store_mean_sales": 6020.5,
+      "store_mean_customers": 571.2,
+      "store_promo_share": 0.45
+    },
+    "735": {
+      "store_mean_sales": 5524.75,
+      "store_mean_customers": 546.18,
+      "store_promo_share": 0.45
+    },
+    "736": {
+      "store_mean_sales": 5266.35,
+      "store_mean_customers": 511.98,
+      "store_promo_share": 0.44
+    },
+    "737": {
+      "store_mean_sales": 6115.19,
+      "store_mean_customers": 902.18,
+      "store_promo_share": 0.45
+    },
+    "738": {
+      "store_mean_sales": 8497.31,
+      "store_mean_customers": 703.06,
+      "store_promo_share": 0.45
+    },
+    "739": {
+      "store_mean_sales": 9492.49,
+      "store_mean_customers": 761.5,
+      "store_promo_share": 0.44
+    },
+    "740": {
+      "store_mean_sales": 6930.92,
+      "store_mean_customers": 507.02,
+      "store_promo_share": 0.45
+    },
+    "741": {
+      "store_mean_sales": 7585.46,
+      "store_mean_customers": 917.57,
+      "store_promo_share": 0.45
+    },
+    "742": {
+      "store_mean_sales": 8019.78,
+      "store_mean_customers": 874.98,
+      "store_promo_share": 0.45
+    },
+    "743": {
+      "store_mean_sales": 3814.15,
+      "store_mean_customers": 418.86,
+      "store_promo_share": 0.45
+    },
+    "744": {
+      "store_mean_sales": 7432.6,
+      "store_mean_customers": 834.0,
+      "store_promo_share": 0.44
+    },
+    "745": {
+      "store_mean_sales": 7501.19,
+      "store_mean_customers": 711.61,
+      "store_promo_share": 0.45
+    },
+    "746": {
+      "store_mean_sales": 6002.68,
+      "store_mean_customers": 507.28,
+      "store_promo_share": 0.45
+    },
+    "747": {
+      "store_mean_sales": 8025.12,
+      "store_mean_customers": 703.28,
+      "store_promo_share": 0.45
+    },
+    "748": {
+      "store_mean_sales": 5738.03,
+      "store_mean_customers": 488.89,
+      "store_promo_share": 0.45
+    },
+    "749": {
+      "store_mean_sales": 5217.68,
+      "store_mean_customers": 640.4,
+      "store_promo_share": 0.45
+    },
+    "750": {
+      "store_mean_sales": 5002.74,
+      "store_mean_customers": 403.67,
+      "store_promo_share": 0.44
+    },
+    "751": {
+      "store_mean_sales": 4225.43,
+      "store_mean_customers": 575.66,
+      "store_promo_share": 0.45
+    },
+    "752": {
+      "store_mean_sales": 5258.99,
+      "store_mean_customers": 461.88,
+      "store_promo_share": 0.45
+    },
+    "753": {
+      "store_mean_sales": 8750.61,
+      "store_mean_customers": 768.62,
+      "store_promo_share": 0.45
+    },
+    "754": {
+      "store_mean_sales": 8139.46,
+      "store_mean_customers": 973.18,
+      "store_promo_share": 0.45
+    },
+    "755": {
+      "store_mean_sales": 10469.19,
+      "store_mean_customers": 896.52,
+      "store_promo_share": 0.45
+    },
+    "756": {
+      "store_mean_sales": 16549.37,
+      "store_mean_customers": 2348.38,
+      "store_promo_share": 0.45
+    },
+    "757": {
+      "store_mean_sales": 6179.54,
+      "store_mean_customers": 533.94,
+      "store_promo_share": 0.45
+    },
+    "758": {
+      "store_mean_sales": 4865.96,
+      "store_mean_customers": 637.57,
+      "store_promo_share": 0.45
+    },
+    "759": {
+      "store_mean_sales": 7002.82,
+      "store_mean_customers": 776.76,
+      "store_promo_share": 0.45
+    },
+    "760": {
+      "store_mean_sales": 7611.51,
+      "store_mean_customers": 1222.59,
+      "store_promo_share": 0.45
+    },
+    "761": {
+      "store_mean_sales": 8714.11,
+      "store_mean_customers": 996.22,
+      "store_promo_share": 0.45
+    },
+    "762": {
+      "store_mean_sales": 3866.7,
+      "store_mean_customers": 388.66,
+      "store_promo_share": 0.45
+    },
+    "763": {
+      "store_mean_sales": 6121.09,
+      "store_mean_customers": 587.38,
+      "store_promo_share": 0.45
+    },
+    "764": {
+      "store_mean_sales": 3511.86,
+      "store_mean_customers": 394.58,
+      "store_promo_share": 0.45
+    },
+    "765": {
+      "store_mean_sales": 8492.37,
+      "store_mean_customers": 710.64,
+      "store_promo_share": 0.45
+    },
+    "766": {
+      "store_mean_sales": 6076.02,
+      "store_mean_customers": 526.49,
+      "store_promo_share": 0.44
+    },
+    "767": {
+      "store_mean_sales": 6020.18,
+      "store_mean_customers": 616.43,
+      "store_promo_share": 0.45
+    },
+    "768": {
+      "store_mean_sales": 12969.96,
+      "store_mean_customers": 1346.59,
+      "store_promo_share": 0.45
+    },
+    "769": {
+      "store_mean_sales": 10758.87,
+      "store_mean_customers": 3066.58,
+      "store_promo_share": 0.38
+    },
+    "770": {
+      "store_mean_sales": 6565.73,
+      "store_mean_customers": 745.03,
+      "store_promo_share": 0.45
+    },
+    "771": {
+      "store_mean_sales": 6705.58,
+      "store_mean_customers": 687.87,
+      "store_promo_share": 0.44
+    },
+    "772": {
+      "store_mean_sales": 3561.15,
+      "store_mean_customers": 487.0,
+      "store_promo_share": 0.45
+    },
+    "773": {
+      "store_mean_sales": 5740.96,
+      "store_mean_customers": 793.72,
+      "store_promo_share": 0.45
+    },
+    "774": {
+      "store_mean_sales": 5498.57,
+      "store_mean_customers": 715.27,
+      "store_promo_share": 0.45
+    },
+    "775": {
+      "store_mean_sales": 8702.95,
+      "store_mean_customers": 623.15,
+      "store_promo_share": 0.44
+    },
+    "776": {
+      "store_mean_sales": 4804.2,
+      "store_mean_customers": 535.45,
+      "store_promo_share": 0.45
+    },
+    "777": {
+      "store_mean_sales": 3961.6,
+      "store_mean_customers": 349.13,
+      "store_promo_share": 0.45
+    },
+    "778": {
+      "store_mean_sales": 5912.44,
+      "store_mean_customers": 804.52,
+      "store_promo_share": 0.44
+    },
+    "779": {
+      "store_mean_sales": 7137.35,
+      "store_mean_customers": 702.1,
+      "store_promo_share": 0.45
+    },
+    "780": {
+      "store_mean_sales": 6552.9,
+      "store_mean_customers": 791.19,
+      "store_promo_share": 0.45
+    },
+    "781": {
+      "store_mean_sales": 4939.89,
+      "store_mean_customers": 676.03,
+      "store_promo_share": 0.45
+    },
+    "782": {
+      "store_mean_sales": 5492.89,
+      "store_mean_customers": 514.12,
+      "store_promo_share": 0.45
+    },
+    "783": {
+      "store_mean_sales": 6851.75,
+      "store_mean_customers": 679.43,
+      "store_promo_share": 0.45
+    },
+    "784": {
+      "store_mean_sales": 7811.23,
+      "store_mean_customers": 832.32,
+      "store_promo_share": 0.45
+    },
+    "785": {
+      "store_mean_sales": 6470.82,
+      "store_mean_customers": 559.91,
+      "store_promo_share": 0.45
+    },
+    "786": {
+      "store_mean_sales": 3581.61,
+      "store_mean_customers": 556.45,
+      "store_promo_share": 0.45
+    },
+    "787": {
+      "store_mean_sales": 10224.13,
+      "store_mean_customers": 1145.28,
+      "store_promo_share": 0.45
+    },
+    "788": {
+      "store_mean_sales": 17974.78,
+      "store_mean_customers": 1722.11,
+      "store_promo_share": 0.45
+    },
+    "789": {
+      "store_mean_sales": 3355.42,
+      "store_mean_customers": 468.26,
+      "store_promo_share": 0.45
+    },
+    "790": {
+      "store_mean_sales": 7446.15,
+      "store_mean_customers": 683.04,
+      "store_promo_share": 0.45
+    },
+    "791": {
+      "store_mean_sales": 7622.36,
+      "store_mean_customers": 809.09,
+      "store_promo_share": 0.45
+    },
+    "792": {
+      "store_mean_sales": 7411.55,
+      "store_mean_customers": 694.87,
+      "store_promo_share": 0.45
+    },
+    "793": {
+      "store_mean_sales": 4827.78,
+      "store_mean_customers": 458.52,
+      "store_promo_share": 0.45
+    },
+    "794": {
+      "store_mean_sales": 3073.8,
+      "store_mean_customers": 522.26,
+      "store_promo_share": 0.45
+    },
+    "795": {
+      "store_mean_sales": 4560.23,
+      "store_mean_customers": 469.16,
+      "store_promo_share": 0.45
+    },
+    "796": {
+      "store_mean_sales": 7224.67,
+      "store_mean_customers": 668.67,
+      "store_promo_share": 0.45
+    },
+    "797": {
+      "store_mean_sales": 4145.91,
+      "store_mean_customers": 410.45,
+      "store_promo_share": 0.44
+    },
+    "798": {
+      "store_mean_sales": 7476.24,
+      "store_mean_customers": 904.07,
+      "store_promo_share": 0.45
+    },
+    "799": {
+      "store_mean_sales": 9904.86,
+      "store_mean_customers": 901.81,
+      "store_promo_share": 0.45
+    },
+    "800": {
+      "store_mean_sales": 5375.0,
+      "store_mean_customers": 503.22,
+      "store_promo_share": 0.45
+    },
+    "801": {
+      "store_mean_sales": 4808.0,
+      "store_mean_customers": 471.5,
+      "store_promo_share": 0.45
+    },
+    "802": {
+      "store_mean_sales": 6829.99,
+      "store_mean_customers": 523.54,
+      "store_promo_share": 0.45
+    },
+    "803": {
+      "store_mean_sales": 6061.3,
+      "store_mean_customers": 494.09,
+      "store_promo_share": 0.45
+    },
+    "804": {
+      "store_mean_sales": 4903.22,
+      "store_mean_customers": 440.5,
+      "store_promo_share": 0.44
+    },
+    "805": {
+      "store_mean_sales": 6120.66,
+      "store_mean_customers": 577.08,
+      "store_promo_share": 0.44
+    },
+    "806": {
+      "store_mean_sales": 6804.05,
+      "store_mean_customers": 526.67,
+      "store_promo_share": 0.44
+    },
+    "807": {
+      "store_mean_sales": 9812.02,
+      "store_mean_customers": 982.96,
+      "store_promo_share": 0.45
+    },
+    "808": {
+      "store_mean_sales": 7274.27,
+      "store_mean_customers": 601.85,
+      "store_promo_share": 0.45
+    },
+    "809": {
+      "store_mean_sales": 9386.55,
+      "store_mean_customers": 803.58,
+      "store_promo_share": 0.45
+    },
+    "810": {
+      "store_mean_sales": 5931.92,
+      "store_mean_customers": 489.46,
+      "store_promo_share": 0.45
+    },
+    "811": {
+      "store_mean_sales": 4129.59,
+      "store_mean_customers": 682.76,
+      "store_promo_share": 0.45
+    },
+    "812": {
+      "store_mean_sales": 6370.53,
+      "store_mean_customers": 778.69,
+      "store_promo_share": 0.45
+    },
+    "813": {
+      "store_mean_sales": 5799.93,
+      "store_mean_customers": 650.08,
+      "store_promo_share": 0.45
+    },
+    "814": {
+      "store_mean_sales": 8474.88,
+      "store_mean_customers": 695.72,
+      "store_promo_share": 0.45
+    },
+    "815": {
+      "store_mean_sales": 8532.56,
+      "store_mean_customers": 829.42,
+      "store_promo_share": 0.44
+    },
+    "816": {
+      "store_mean_sales": 5159.04,
+      "store_mean_customers": 747.4,
+      "store_promo_share": 0.45
+    },
+    "817": {
+      "store_mean_sales": 21796.5,
+      "store_mean_customers": 3137.66,
+      "store_promo_share": 0.45
+    },
+    "818": {
+      "store_mean_sales": 6104.96,
+      "store_mean_customers": 635.53,
+      "store_promo_share": 0.45
+    },
+    "819": {
+      "store_mean_sales": 6099.48,
+      "store_mean_customers": 541.86,
+      "store_promo_share": 0.45
+    },
+    "820": {
+      "store_mean_sales": 12087.59,
+      "store_mean_customers": 1093.18,
+      "store_promo_share": 0.44
+    },
+    "821": {
+      "store_mean_sales": 6935.57,
+      "store_mean_customers": 851.87,
+      "store_promo_share": 0.45
+    },
+    "822": {
+      "store_mean_sales": 7750.62,
+      "store_mean_customers": 639.35,
+      "store_promo_share": 0.45
+    },
+    "823": {
+      "store_mean_sales": 5789.17,
+      "store_mean_customers": 569.9,
+      "store_promo_share": 0.45
+    },
+    "824": {
+      "store_mean_sales": 6804.24,
+      "store_mean_customers": 860.11,
+      "store_promo_share": 0.45
+    },
+    "825": {
+      "store_mean_sales": 4526.07,
+      "store_mean_customers": 534.35,
+      "store_promo_share": 0.44
+    },
+    "826": {
+      "store_mean_sales": 8843.25,
+      "store_mean_customers": 774.06,
+      "store_promo_share": 0.45
+    },
+    "827": {
+      "store_mean_sales": 12621.59,
+      "store_mean_customers": 1646.74,
+      "store_promo_share": 0.45
+    },
+    "828": {
+      "store_mean_sales": 5203.04,
+      "store_mean_customers": 588.7,
+      "store_promo_share": 0.45
+    },
+    "829": {
+      "store_mean_sales": 5932.24,
+      "store_mean_customers": 792.42,
+      "store_promo_share": 0.45
+    },
+    "830": {
+      "store_mean_sales": 6163.72,
+      "store_mean_customers": 527.07,
+      "store_promo_share": 0.45
+    },
+    "831": {
+      "store_mean_sales": 12708.71,
+      "store_mean_customers": 1582.1,
+      "store_promo_share": 0.45
+    },
+    "832": {
+      "store_mean_sales": 6542.21,
+      "store_mean_customers": 554.51,
+      "store_promo_share": 0.45
+    },
+    "833": {
+      "store_mean_sales": 5518.04,
+      "store_mean_customers": 507.48,
+      "store_promo_share": 0.45
+    },
+    "834": {
+      "store_mean_sales": 5862.87,
+      "store_mean_customers": 640.05,
+      "store_promo_share": 0.45
+    },
+    "835": {
+      "store_mean_sales": 5177.98,
+      "store_mean_customers": 662.13,
+      "store_promo_share": 0.45
+    },
+    "836": {
+      "store_mean_sales": 5892.65,
+      "store_mean_customers": 712.3,
+      "store_promo_share": 0.45
+    },
+    "837": {
+      "store_mean_sales": 3445.58,
+      "store_mean_customers": 457.58,
+      "store_promo_share": 0.45
+    },
+    "838": {
+      "store_mean_sales": 7964.78,
+      "store_mean_customers": 818.0,
+      "store_promo_share": 0.45
+    },
+    "839": {
+      "store_mean_sales": 5198.23,
+      "store_mean_customers": 655.21,
+      "store_promo_share": 0.45
+    },
+    "840": {
+      "store_mean_sales": 7373.81,
+      "store_mean_customers": 1062.45,
+      "store_promo_share": 0.45
+    },
+    "841": {
+      "store_mean_sales": 2994.38,
+      "store_mean_customers": 414.42,
+      "store_promo_share": 0.45
+    },
+    "842": {
+      "store_mean_sales": 18458.03,
+      "store_mean_customers": 1147.61,
+      "store_promo_share": 0.44
+    },
+    "843": {
+      "store_mean_sales": 9464.75,
+      "store_mean_customers": 1120.22,
+      "store_promo_share": 0.45
+    },
+    "844": {
+      "store_mean_sales": 4184.5,
+      "store_mean_customers": 456.46,
+      "store_promo_share": 0.45
+    },
+    "845": {
+      "store_mean_sales": 4813.22,
+      "store_mean_customers": 358.25,
+      "store_promo_share": 0.45
+    },
+    "846": {
+      "store_mean_sales": 9229.48,
+      "store_mean_customers": 868.6,
+      "store_promo_share": 0.45
+    },
+    "847": {
+      "store_mean_sales": 7140.79,
+      "store_mean_customers": 1017.31,
+      "store_promo_share": 0.45
+    },
+    "848": {
+      "store_mean_sales": 6608.42,
+      "store_mean_customers": 752.04,
+      "store_promo_share": 0.45
+    },
+    "849": {
+      "store_mean_sales": 8142.1,
+      "store_mean_customers": 890.97,
+      "store_promo_share": 0.45
+    },
+    "850": {
+      "store_mean_sales": 6201.67,
+      "store_mean_customers": 656.51,
+      "store_promo_share": 0.45
+    },
+    "851": {
+      "store_mean_sales": 5464.57,
+      "store_mean_customers": 471.71,
+      "store_promo_share": 0.44
+    },
+    "852": {
+      "store_mean_sales": 4618.06,
+      "store_mean_customers": 585.92,
+      "store_promo_share": 0.45
+    },
+    "853": {
+      "store_mean_sales": 9214.98,
+      "store_mean_customers": 1018.42,
+      "store_promo_share": 0.45
+    },
+    "854": {
+      "store_mean_sales": 6606.64,
+      "store_mean_customers": 685.4,
+      "store_promo_share": 0.45
+    },
+    "855": {
+      "store_mean_sales": 5745.47,
+      "store_mean_customers": 613.9,
+      "store_promo_share": 0.45
+    },
+    "856": {
+      "store_mean_sales": 7133.38,
+      "store_mean_customers": 959.23,
+      "store_promo_share": 0.45
+    },
+    "857": {
+      "store_mean_sales": 7400.68,
+      "store_mean_customers": 921.79,
+      "store_promo_share": 0.45
+    },
+    "858": {
+      "store_mean_sales": 4728.55,
+      "store_mean_customers": 416.35,
+      "store_promo_share": 0.44
+    },
+    "859": {
+      "store_mean_sales": 7478.0,
+      "store_mean_customers": 724.44,
+      "store_promo_share": 0.44
+    },
+    "860": {
+      "store_mean_sales": 5742.45,
+      "store_mean_customers": 729.82,
+      "store_promo_share": 0.45
+    },
+    "861": {
+      "store_mean_sales": 3477.53,
+      "store_mean_customers": 507.36,
+      "store_promo_share": 0.45
+    },
+    "862": {
+      "store_mean_sales": 8579.26,
+      "store_mean_customers": 1122.63,
+      "store_promo_share": 0.45
+    },
+    "863": {
+      "store_mean_sales": 7685.53,
+      "store_mean_customers": 917.62,
+      "store_promo_share": 0.4
+    },
+    "864": {
+      "store_mean_sales": 4255.04,
+      "store_mean_customers": 586.53,
+      "store_promo_share": 0.45
+    },
+    "865": {
+      "store_mean_sales": 7544.4,
+      "store_mean_customers": 637.7,
+      "store_promo_share": 0.45
+    },
+    "866": {
+      "store_mean_sales": 6866.33,
+      "store_mean_customers": 486.22,
+      "store_promo_share": 0.45
+    },
+    "867": {
+      "store_mean_sales": 4309.16,
+      "store_mean_customers": 408.68,
+      "store_promo_share": 0.4
+    },
+    "868": {
+      "store_mean_sales": 9561.25,
+      "store_mean_customers": 653.65,
+      "store_promo_share": 0.45
+    },
+    "869": {
+      "store_mean_sales": 5987.82,
+      "store_mean_customers": 874.2,
+      "store_promo_share": 0.45
+    },
+    "870": {
+      "store_mean_sales": 6929.79,
+      "store_mean_customers": 868.59,
+      "store_promo_share": 0.45
+    },
+    "871": {
+      "store_mean_sales": 6222.21,
+      "store_mean_customers": 477.75,
+      "store_promo_share": 0.45
+    },
+    "872": {
+      "store_mean_sales": 8594.12,
+      "store_mean_customers": 829.78,
+      "store_promo_share": 0.45
+    },
+    "873": {
+      "store_mean_sales": 3842.45,
+      "store_mean_customers": 458.41,
+      "store_promo_share": 0.45
+    },
+    "874": {
+      "store_mean_sales": 4568.02,
+      "store_mean_customers": 509.21,
+      "store_promo_share": 0.45
+    },
+    "875": {
+      "store_mean_sales": 5073.45,
+      "store_mean_customers": 472.28,
+      "store_promo_share": 0.45
+    },
+    "876": {
+      "store_mean_sales": 9162.04,
+      "store_mean_customers": 1017.31,
+      "store_promo_share": 0.45
+    },
+    "877": {
+      "store_mean_sales": 6321.93,
+      "store_mean_customers": 873.34,
+      "store_promo_share": 0.44
+    },
+    "878": {
+      "store_mean_sales": 8735.56,
+      "store_mean_customers": 797.88,
+      "store_promo_share": 0.45
+    },
+    "879": {
+      "store_mean_sales": 3738.62,
+      "store_mean_customers": 347.38,
+      "store_promo_share": 0.44
+    },
+    "880": {
+      "store_mean_sales": 7473.8,
+      "store_mean_customers": 789.01,
+      "store_promo_share": 0.45
+    },
+    "881": {
+      "store_mean_sales": 4209.04,
+      "store_mean_customers": 623.53,
+      "store_promo_share": 0.45
+    },
+    "882": {
+      "store_mean_sales": 6642.62,
+      "store_mean_customers": 848.92,
+      "store_promo_share": 0.45
+    },
+    "883": {
+      "store_mean_sales": 4781.79,
+      "store_mean_customers": 505.06,
+      "store_promo_share": 0.45
+    },
+    "884": {
+      "store_mean_sales": 5488.99,
+      "store_mean_customers": 526.63,
+      "store_promo_share": 0.44
+    },
+    "885": {
+      "store_mean_sales": 5440.99,
+      "store_mean_customers": 728.94,
+      "store_promo_share": 0.45
+    },
+    "886": {
+      "store_mean_sales": 6423.67,
+      "store_mean_customers": 608.9,
+      "store_promo_share": 0.45
+    },
+    "887": {
+      "store_mean_sales": 6892.01,
+      "store_mean_customers": 578.41,
+      "store_promo_share": 0.45
+    },
+    "888": {
+      "store_mean_sales": 7950.19,
+      "store_mean_customers": 741.17,
+      "store_promo_share": 0.45
+    },
+    "889": {
+      "store_mean_sales": 4142.26,
+      "store_mean_customers": 453.96,
+      "store_promo_share": 0.45
+    },
+    "890": {
+      "store_mean_sales": 5686.65,
+      "store_mean_customers": 443.24,
+      "store_promo_share": 0.44
+    },
+    "891": {
+      "store_mean_sales": 8011.93,
+      "store_mean_customers": 1105.33,
+      "store_promo_share": 0.45
+    },
+    "892": {
+      "store_mean_sales": 7609.6,
+      "store_mean_customers": 782.08,
+      "store_promo_share": 0.45
+    },
+    "893": {
+      "store_mean_sales": 6401.36,
+      "store_mean_customers": 830.8,
+      "store_promo_share": 0.44
+    },
+    "894": {
+      "store_mean_sales": 8472.31,
+      "store_mean_customers": 1037.58,
+      "store_promo_share": 0.45
+    },
+    "895": {
+      "store_mean_sales": 9282.28,
+      "store_mean_customers": 880.66,
+      "store_promo_share": 0.45
+    },
+    "896": {
+      "store_mean_sales": 6924.98,
+      "store_mean_customers": 1087.57,
+      "store_promo_share": 0.45
+    },
+    "897": {
+      "store_mean_sales": 3506.51,
+      "store_mean_customers": 346.21,
+      "store_promo_share": 0.45
+    },
+    "898": {
+      "store_mean_sales": 6616.76,
+      "store_mean_customers": 711.01,
+      "store_promo_share": 0.45
+    },
+    "899": {
+      "store_mean_sales": 5282.94,
+      "store_mean_customers": 565.32,
+      "store_promo_share": 0.45
+    },
+    "900": {
+      "store_mean_sales": 5799.47,
+      "store_mean_customers": 546.91,
+      "store_promo_share": 0.44
+    },
+    "901": {
+      "store_mean_sales": 7237.03,
+      "store_mean_customers": 640.39,
+      "store_promo_share": 0.45
+    },
+    "902": {
+      "store_mean_sales": 4945.57,
+      "store_mean_customers": 635.14,
+      "store_promo_share": 0.44
+    },
+    "903": {
+      "store_mean_sales": 11720.13,
+      "store_mean_customers": 818.51,
+      "store_promo_share": 0.44
+    },
+    "904": {
+      "store_mean_sales": 6028.68,
+      "store_mean_customers": 516.35,
+      "store_promo_share": 0.44
+    },
+    "905": {
+      "store_mean_sales": 8631.82,
+      "store_mean_customers": 1282.26,
+      "store_promo_share": 0.45
+    },
+    "906": {
+      "store_mean_sales": 10942.39,
+      "store_mean_customers": 1274.01,
+      "store_promo_share": 0.45
+    },
+    "907": {
+      "store_mean_sales": 6246.3,
+      "store_mean_customers": 828.66,
+      "store_promo_share": 0.45
+    },
+    "908": {
+      "store_mean_sales": 4244.89,
+      "store_mean_customers": 363.95,
+      "store_promo_share": 0.45
+    },
+    "909": {
+      "store_mean_sales": 10532.05,
+      "store_mean_customers": 1015.0,
+      "store_promo_share": 0.44
+    },
+    "910": {
+      "store_mean_sales": 5698.15,
+      "store_mean_customers": 574.55,
+      "store_promo_share": 0.45
+    },
+    "911": {
+      "store_mean_sales": 9883.92,
+      "store_mean_customers": 910.75,
+      "store_promo_share": 0.45
+    },
+    "912": {
+      "store_mean_sales": 5763.25,
+      "store_mean_customers": 760.27,
+      "store_promo_share": 0.45
+    },
+    "913": {
+      "store_mean_sales": 8901.73,
+      "store_mean_customers": 1165.69,
+      "store_promo_share": 0.45
+    },
+    "914": {
+      "store_mean_sales": 9517.66,
+      "store_mean_customers": 1137.78,
+      "store_promo_share": 0.45
+    },
+    "915": {
+      "store_mean_sales": 6308.26,
+      "store_mean_customers": 514.19,
+      "store_promo_share": 0.44
+    },
+    "916": {
+      "store_mean_sales": 5372.49,
+      "store_mean_customers": 705.87,
+      "store_promo_share": 0.45
+    },
+    "917": {
+      "store_mean_sales": 6714.05,
+      "store_mean_customers": 744.16,
+      "store_promo_share": 0.45
+    },
+    "918": {
+      "store_mean_sales": 5189.58,
+      "store_mean_customers": 555.01,
+      "store_promo_share": 0.45
+    },
+    "919": {
+      "store_mean_sales": 5530.31,
+      "store_mean_customers": 678.01,
+      "store_promo_share": 0.44
+    },
+    "920": {
+      "store_mean_sales": 5727.75,
+      "store_mean_customers": 580.14,
+      "store_promo_share": 0.44
+    },
+    "921": {
+      "store_mean_sales": 9528.95,
+      "store_mean_customers": 1102.57,
+      "store_promo_share": 0.45
+    },
+    "922": {
+      "store_mean_sales": 7401.29,
+      "store_mean_customers": 714.92,
+      "store_promo_share": 0.45
+    },
+    "923": {
+      "store_mean_sales": 5312.34,
+      "store_mean_customers": 638.61,
+      "store_promo_share": 0.45
+    },
+    "924": {
+      "store_mean_sales": 4767.57,
+      "store_mean_customers": 452.79,
+      "store_promo_share": 0.45
+    },
+    "925": {
+      "store_mean_sales": 6675.0,
+      "store_mean_customers": 1195.78,
+      "store_promo_share": 0.45
+    },
+    "926": {
+      "store_mean_sales": 7258.33,
+      "store_mean_customers": 543.53,
+      "store_promo_share": 0.45
+    },
+    "927": {
+      "store_mean_sales": 6573.5,
+      "store_mean_customers": 875.85,
+      "store_promo_share": 0.45
+    },
+    "928": {
+      "store_mean_sales": 8022.4,
+      "store_mean_customers": 695.52,
+      "store_promo_share": 0.45
+    },
+    "929": {
+      "store_mean_sales": 5811.5,
+      "store_mean_customers": 712.4,
+      "store_promo_share": 0.45
+    },
+    "930": {
+      "store_mean_sales": 7166.06,
+      "store_mean_customers": 1175.79,
+      "store_promo_share": 0.45
+    },
+    "931": {
+      "store_mean_sales": 3534.73,
+      "store_mean_customers": 434.42,
+      "store_promo_share": 0.4
+    },
+    "932": {
+      "store_mean_sales": 7388.61,
+      "store_mean_customers": 731.98,
+      "store_promo_share": 0.44
+    },
+    "933": {
+      "store_mean_sales": 7328.19,
+      "store_mean_customers": 908.08,
+      "store_promo_share": 0.45
+    },
+    "934": {
+      "store_mean_sales": 6766.43,
+      "store_mean_customers": 681.72,
+      "store_promo_share": 0.45
+    },
+    "935": {
+      "store_mean_sales": 5634.94,
+      "store_mean_customers": 600.76,
+      "store_promo_share": 0.45
+    },
+    "936": {
+      "store_mean_sales": 7085.41,
+      "store_mean_customers": 896.19,
+      "store_promo_share": 0.45
+    },
+    "937": {
+      "store_mean_sales": 7212.3,
+      "store_mean_customers": 585.45,
+      "store_promo_share": 0.45
+    },
+    "938": {
+      "store_mean_sales": 9401.02,
+      "store_mean_customers": 964.73,
+      "store_promo_share": 0.45
+    },
+    "939": {
+      "store_mean_sales": 5982.62,
+      "store_mean_customers": 578.25,
+      "store_promo_share": 0.45
+    },
+    "940": {
+      "store_mean_sales": 7234.42,
+      "store_mean_customers": 743.38,
+      "store_promo_share": 0.45
+    },
+    "941": {
+      "store_mean_sales": 5009.04,
+      "store_mean_customers": 554.17,
+      "store_promo_share": 0.44
+    },
+    "942": {
+      "store_mean_sales": 6035.21,
+      "store_mean_customers": 469.77,
+      "store_promo_share": 0.45
+    },
+    "943": {
+      "store_mean_sales": 6958.14,
+      "store_mean_customers": 606.17,
+      "store_promo_share": 0.45
+    },
+    "944": {
+      "store_mean_sales": 7972.07,
+      "store_mean_customers": 1235.47,
+      "store_promo_share": 0.45
+    },
+    "945": {
+      "store_mean_sales": 4377.59,
+      "store_mean_customers": 532.69,
+      "store_promo_share": 0.45
+    },
+    "946": {
+      "store_mean_sales": 4197.26,
+      "store_mean_customers": 533.38,
+      "store_promo_share": 0.45
+    },
+    "947": {
+      "store_mean_sales": 8431.68,
+      "store_mean_customers": 1144.52,
+      "store_promo_share": 0.45
+    },
+    "948": {
+      "store_mean_sales": 6867.9,
+      "store_mean_customers": 1693.81,
+      "store_promo_share": 0.38
+    },
+    "949": {
+      "store_mean_sales": 5347.86,
+      "store_mean_customers": 497.59,
+      "store_promo_share": 0.45
+    },
+    "950": {
+      "store_mean_sales": 5733.72,
+      "store_mean_customers": 562.43,
+      "store_promo_share": 0.45
+    },
+    "951": {
+      "store_mean_sales": 7763.49,
+      "store_mean_customers": 719.79,
+      "store_promo_share": 0.45
+    },
+    "952": {
+      "store_mean_sales": 6602.31,
+      "store_mean_customers": 532.15,
+      "store_promo_share": 0.44
+    },
+    "953": {
+      "store_mean_sales": 5322.86,
+      "store_mean_customers": 544.06,
+      "store_promo_share": 0.45
+    },
+    "954": {
+      "store_mean_sales": 6985.73,
+      "store_mean_customers": 910.32,
+      "store_promo_share": 0.45
+    },
+    "955": {
+      "store_mean_sales": 4705.12,
+      "store_mean_customers": 456.54,
+      "store_promo_share": 0.45
+    },
+    "956": {
+      "store_mean_sales": 3895.82,
+      "store_mean_customers": 500.97,
+      "store_promo_share": 0.45
+    },
+    "957": {
+      "store_mean_sales": 7899.1,
+      "store_mean_customers": 852.31,
+      "store_promo_share": 0.45
+    },
+    "958": {
+      "store_mean_sales": 4268.55,
+      "store_mean_customers": 565.88,
+      "store_promo_share": 0.45
+    },
+    "959": {
+      "store_mean_sales": 7044.13,
+      "store_mean_customers": 745.04,
+      "store_promo_share": 0.45
+    },
+    "960": {
+      "store_mean_sales": 6702.79,
+      "store_mean_customers": 552.49,
+      "store_promo_share": 0.45
+    },
+    "961": {
+      "store_mean_sales": 6528.49,
+      "store_mean_customers": 691.36,
+      "store_promo_share": 0.45
+    },
+    "962": {
+      "store_mean_sales": 6700.38,
+      "store_mean_customers": 912.81,
+      "store_promo_share": 0.45
+    },
+    "963": {
+      "store_mean_sales": 10752.66,
+      "store_mean_customers": 1018.11,
+      "store_promo_share": 0.45
+    },
+    "964": {
+      "store_mean_sales": 9803.21,
+      "store_mean_customers": 1400.0,
+      "store_promo_share": 0.45
+    },
+    "965": {
+      "store_mean_sales": 8512.6,
+      "store_mean_customers": 909.49,
+      "store_promo_share": 0.45
+    },
+    "966": {
+      "store_mean_sales": 4825.84,
+      "store_mean_customers": 612.75,
+      "store_promo_share": 0.45
+    },
+    "967": {
+      "store_mean_sales": 8675.39,
+      "store_mean_customers": 931.13,
+      "store_promo_share": 0.45
+    },
+    "968": {
+      "store_mean_sales": 7186.63,
+      "store_mean_customers": 877.13,
+      "store_promo_share": 0.45
+    },
+    "969": {
+      "store_mean_sales": 3473.82,
+      "store_mean_customers": 594.52,
+      "store_promo_share": 0.45
+    },
+    "970": {
+      "store_mean_sales": 3320.77,
+      "store_mean_customers": 402.87,
+      "store_promo_share": 0.45
+    },
+    "971": {
+      "store_mean_sales": 8254.2,
+      "store_mean_customers": 986.62,
+      "store_promo_share": 0.45
+    },
+    "972": {
+      "store_mean_sales": 3430.81,
+      "store_mean_customers": 389.37,
+      "store_promo_share": 0.45
+    },
+    "973": {
+      "store_mean_sales": 6414.39,
+      "store_mean_customers": 789.39,
+      "store_promo_share": 0.45
+    },
+    "974": {
+      "store_mean_sales": 11493.11,
+      "store_mean_customers": 1560.46,
+      "store_promo_share": 0.44
+    },
+    "975": {
+      "store_mean_sales": 7730.78,
+      "store_mean_customers": 747.34,
+      "store_promo_share": 0.45
+    },
+    "976": {
+      "store_mean_sales": 6985.45,
+      "store_mean_customers": 720.4,
+      "store_promo_share": 0.45
+    },
+    "977": {
+      "store_mean_sales": 4792.02,
+      "store_mean_customers": 513.09,
+      "store_promo_share": 0.44
+    },
+    "978": {
+      "store_mean_sales": 7210.2,
+      "store_mean_customers": 973.96,
+      "store_promo_share": 0.45
+    },
+    "979": {
+      "store_mean_sales": 6245.18,
+      "store_mean_customers": 637.06,
+      "store_promo_share": 0.45
+    },
+    "980": {
+      "store_mean_sales": 7068.68,
+      "store_mean_customers": 560.13,
+      "store_promo_share": 0.45
+    },
+    "981": {
+      "store_mean_sales": 7319.51,
+      "store_mean_customers": 756.55,
+      "store_promo_share": 0.45
+    },
+    "982": {
+      "store_mean_sales": 8044.01,
+      "store_mean_customers": 691.97,
+      "store_promo_share": 0.45
+    },
+    "983": {
+      "store_mean_sales": 10393.3,
+      "store_mean_customers": 1400.09,
+      "store_promo_share": 0.45
+    },
+    "984": {
+      "store_mean_sales": 6059.22,
+      "store_mean_customers": 741.23,
+      "store_promo_share": 0.45
+    },
+    "985": {
+      "store_mean_sales": 8375.77,
+      "store_mean_customers": 774.57,
+      "store_promo_share": 0.45
+    },
+    "986": {
+      "store_mean_sales": 6296.9,
+      "store_mean_customers": 840.1,
+      "store_promo_share": 0.45
+    },
+    "987": {
+      "store_mean_sales": 6858.96,
+      "store_mean_customers": 870.23,
+      "store_promo_share": 0.45
+    },
+    "988": {
+      "store_mean_sales": 4678.19,
+      "store_mean_customers": 718.79,
+      "store_promo_share": 0.45
+    },
+    "989": {
+      "store_mean_sales": 5228.88,
+      "store_mean_customers": 573.22,
+      "store_promo_share": 0.44
+    },
+    "990": {
+      "store_mean_sales": 6407.07,
+      "store_mean_customers": 574.12,
+      "store_promo_share": 0.45
+    },
+    "991": {
+      "store_mean_sales": 5753.21,
+      "store_mean_customers": 538.37,
+      "store_promo_share": 0.45
+    },
+    "992": {
+      "store_mean_sales": 5748.7,
+      "store_mean_customers": 706.27,
+      "store_promo_share": 0.45
+    },
+    "993": {
+      "store_mean_sales": 7613.94,
+      "store_mean_customers": 755.27,
+      "store_promo_share": 0.45
+    },
+    "994": {
+      "store_mean_sales": 4523.49,
+      "store_mean_customers": 442.45,
+      "store_promo_share": 0.45
+    },
+    "995": {
+      "store_mean_sales": 9253.6,
+      "store_mean_customers": 789.38,
+      "store_promo_share": 0.45
+    },
+    "996": {
+      "store_mean_sales": 6478.84,
+      "store_mean_customers": 696.65,
+      "store_promo_share": 0.45
+    },
+    "997": {
+      "store_mean_sales": 5166.83,
+      "store_mean_customers": 413.62,
+      "store_promo_share": 0.45
+    },
+    "998": {
+      "store_mean_sales": 4301.8,
+      "store_mean_customers": 534.21,
+      "store_promo_share": 0.45
+    },
+    "999": {
+      "store_mean_sales": 9181.64,
+      "store_mean_customers": 661.97,
+      "store_promo_share": 0.45
+    },
+    "1000": {
+      "store_mean_sales": 7471.04,
+      "store_mean_customers": 683.82,
+      "store_promo_share": 0.44
+    },
+    "1001": {
+      "store_mean_sales": 5398.3,
+      "store_mean_customers": 621.6,
+      "store_promo_share": 0.45
+    },
+    "1002": {
+      "store_mean_sales": 6024.41,
+      "store_mean_customers": 715.9,
+      "store_promo_share": 0.45
+    },
+    "1003": {
+      "store_mean_sales": 7417.92,
+      "store_mean_customers": 778.64,
+      "store_promo_share": 0.45
+    },
+    "1004": {
+      "store_mean_sales": 5136.57,
+      "store_mean_customers": 450.25,
+      "store_promo_share": 0.44
+    },
+    "1005": {
+      "store_mean_sales": 6209.62,
+      "store_mean_customers": 938.8,
+      "store_promo_share": 0.45
+    },
+    "1006": {
+      "store_mean_sales": 6351.25,
+      "store_mean_customers": 866.22,
+      "store_promo_share": 0.45
+    },
+    "1007": {
+      "store_mean_sales": 6977.57,
+      "store_mean_customers": 816.34,
+      "store_promo_share": 0.45
+    },
+    "1008": {
+      "store_mean_sales": 5312.71,
+      "store_mean_customers": 717.04,
+      "store_promo_share": 0.45
+    },
+    "1009": {
+      "store_mean_sales": 4761.93,
+      "store_mean_customers": 458.21,
+      "store_promo_share": 0.44
+    },
+    "1010": {
+      "store_mean_sales": 8839.98,
+      "store_mean_customers": 807.95,
+      "store_promo_share": 0.45
+    },
+    "1011": {
+      "store_mean_sales": 7921.02,
+      "store_mean_customers": 952.26,
+      "store_promo_share": 0.45
+    },
+    "1012": {
+      "store_mean_sales": 6073.13,
+      "store_mean_customers": 519.11,
+      "store_promo_share": 0.44
+    },
+    "1013": {
+      "store_mean_sales": 4015.66,
+      "store_mean_customers": 446.19,
+      "store_promo_share": 0.45
+    },
+    "1014": {
+      "store_mean_sales": 12313.91,
+      "store_mean_customers": 1364.27,
+      "store_promo_share": 0.45
+    },
+    "1015": {
+      "store_mean_sales": 6029.79,
+      "store_mean_customers": 492.78,
+      "store_promo_share": 0.45
+    },
+    "1016": {
+      "store_mean_sales": 5398.46,
+      "store_mean_customers": 500.71,
+      "store_promo_share": 0.45
+    },
+    "1017": {
+      "store_mean_sales": 7268.33,
+      "store_mean_customers": 1025.72,
+      "store_promo_share": 0.45
+    },
+    "1018": {
+      "store_mean_sales": 11781.0,
+      "store_mean_customers": 1365.3,
+      "store_promo_share": 0.45
+    },
+    "1019": {
+      "store_mean_sales": 9103.03,
+      "store_mean_customers": 757.46,
+      "store_promo_share": 0.44
+    },
+    "1020": {
+      "store_mean_sales": 9056.07,
+      "store_mean_customers": 1115.92,
+      "store_promo_share": 0.45
+    },
+    "1021": {
+      "store_mean_sales": 8843.18,
+      "store_mean_customers": 1060.31,
+      "store_promo_share": 0.45
+    },
+    "1022": {
+      "store_mean_sales": 7335.57,
+      "store_mean_customers": 826.72,
+      "store_promo_share": 0.45
+    },
+    "1023": {
+      "store_mean_sales": 6175.47,
+      "store_mean_customers": 634.12,
+      "store_promo_share": 0.45
+    },
+    "1024": {
+      "store_mean_sales": 6140.53,
+      "store_mean_customers": 788.0,
+      "store_promo_share": 0.45
+    },
+    "1025": {
+      "store_mean_sales": 7420.02,
+      "store_mean_customers": 866.91,
+      "store_promo_share": 0.45
+    },
+    "1026": {
+      "store_mean_sales": 9508.0,
+      "store_mean_customers": 1184.36,
+      "store_promo_share": 0.45
+    },
+    "1027": {
+      "store_mean_sales": 13109.69,
+      "store_mean_customers": 1662.16,
+      "store_promo_share": 0.44
+    },
+    "1028": {
+      "store_mean_sales": 4720.66,
+      "store_mean_customers": 548.15,
+      "store_promo_share": 0.45
+    },
+    "1029": {
+      "store_mean_sales": 5423.97,
+      "store_mean_customers": 758.91,
+      "store_promo_share": 0.45
+    },
+    "1030": {
+      "store_mean_sales": 3610.35,
+      "store_mean_customers": 332.78,
+      "store_promo_share": 0.45
+    },
+    "1031": {
+      "store_mean_sales": 4844.98,
+      "store_mean_customers": 419.04,
+      "store_promo_share": 0.45
+    },
+    "1032": {
+      "store_mean_sales": 9202.06,
+      "store_mean_customers": 968.28,
+      "store_promo_share": 0.45
+    },
+    "1033": {
+      "store_mean_sales": 13855.11,
+      "store_mean_customers": 1301.37,
+      "store_promo_share": 0.45
+    },
+    "1034": {
+      "store_mean_sales": 6516.98,
+      "store_mean_customers": 732.16,
+      "store_promo_share": 0.45
+    },
+    "1035": {
+      "store_mean_sales": 4882.33,
+      "store_mean_customers": 579.68,
+      "store_promo_share": 0.45
+    },
+    "1036": {
+      "store_mean_sales": 4982.76,
+      "store_mean_customers": 472.38,
+      "store_promo_share": 0.45
+    },
+    "1037": {
+      "store_mean_sales": 6939.81,
+      "store_mean_customers": 879.52,
+      "store_promo_share": 0.45
+    },
+    "1038": {
+      "store_mean_sales": 5902.36,
+      "store_mean_customers": 513.63,
+      "store_promo_share": 0.44
+    },
+    "1039": {
+      "store_mean_sales": 8212.61,
+      "store_mean_customers": 1044.75,
+      "store_promo_share": 0.45
+    },
+    "1040": {
+      "store_mean_sales": 8703.71,
+      "store_mean_customers": 869.88,
+      "store_promo_share": 0.45
+    },
+    "1041": {
+      "store_mean_sales": 6101.94,
+      "store_mean_customers": 657.13,
+      "store_promo_share": 0.44
+    },
+    "1042": {
+      "store_mean_sales": 4138.45,
+      "store_mean_customers": 549.52,
+      "store_promo_share": 0.45
+    },
+    "1043": {
+      "store_mean_sales": 8830.17,
+      "store_mean_customers": 1213.61,
+      "store_promo_share": 0.45
+    },
+    "1044": {
+      "store_mean_sales": 6654.78,
+      "store_mean_customers": 899.14,
+      "store_promo_share": 0.45
+    },
+    "1045": {
+      "store_mean_sales": 7461.81,
+      "store_mean_customers": 906.72,
+      "store_promo_share": 0.4
+    },
+    "1046": {
+      "store_mean_sales": 8677.75,
+      "store_mean_customers": 683.68,
+      "store_promo_share": 0.45
+    },
+    "1047": {
+      "store_mean_sales": 4883.08,
+      "store_mean_customers": 526.62,
+      "store_promo_share": 0.45
+    },
+    "1048": {
+      "store_mean_sales": 6855.83,
+      "store_mean_customers": 530.53,
+      "store_promo_share": 0.45
+    },
+    "1049": {
+      "store_mean_sales": 3996.64,
+      "store_mean_customers": 636.98,
+      "store_promo_share": 0.44
+    },
+    "1050": {
+      "store_mean_sales": 7404.67,
+      "store_mean_customers": 519.25,
+      "store_promo_share": 0.45
+    },
+    "1051": {
+      "store_mean_sales": 7457.94,
+      "store_mean_customers": 1005.63,
+      "store_promo_share": 0.45
+    },
+    "1052": {
+      "store_mean_sales": 7282.46,
+      "store_mean_customers": 760.25,
+      "store_promo_share": 0.45
+    },
+    "1053": {
+      "store_mean_sales": 8958.51,
+      "store_mean_customers": 1012.62,
+      "store_promo_share": 0.45
+    },
+    "1054": {
+      "store_mean_sales": 6019.53,
+      "store_mean_customers": 617.97,
+      "store_promo_share": 0.45
+    },
+    "1055": {
+      "store_mean_sales": 7931.44,
+      "store_mean_customers": 993.46,
+      "store_promo_share": 0.45
+    },
+    "1056": {
+      "store_mean_sales": 3824.65,
+      "store_mean_customers": 365.66,
+      "store_promo_share": 0.44
+    },
+    "1057": {
+      "store_mean_sales": 6436.2,
+      "store_mean_customers": 642.68,
+      "store_promo_share": 0.45
+    },
+    "1058": {
+      "store_mean_sales": 7274.29,
+      "store_mean_customers": 704.11,
+      "store_promo_share": 0.45
+    },
+    "1059": {
+      "store_mean_sales": 8405.53,
+      "store_mean_customers": 1154.76,
+      "store_promo_share": 0.45
+    },
+    "1060": {
+      "store_mean_sales": 7329.83,
+      "store_mean_customers": 852.0,
+      "store_promo_share": 0.45
+    },
+    "1061": {
+      "store_mean_sales": 7325.03,
+      "store_mean_customers": 552.17,
+      "store_promo_share": 0.45
+    },
+    "1062": {
+      "store_mean_sales": 6414.74,
+      "store_mean_customers": 594.36,
+      "store_promo_share": 0.45
+    },
+    "1063": {
+      "store_mean_sales": 4264.21,
+      "store_mean_customers": 531.76,
+      "store_promo_share": 0.45
+    },
+    "1064": {
+      "store_mean_sales": 9447.67,
+      "store_mean_customers": 1071.59,
+      "store_promo_share": 0.45
+    },
+    "1065": {
+      "store_mean_sales": 4189.18,
+      "store_mean_customers": 485.26,
+      "store_promo_share": 0.44
+    },
+    "1066": {
+      "store_mean_sales": 11149.74,
+      "store_mean_customers": 1135.48,
+      "store_promo_share": 0.45
+    },
+    "1067": {
+      "store_mean_sales": 5721.96,
+      "store_mean_customers": 488.63,
+      "store_promo_share": 0.44
+    },
+    "1068": {
+      "store_mean_sales": 4430.91,
+      "store_mean_customers": 309.17,
+      "store_promo_share": 0.45
+    },
+    "1069": {
+      "store_mean_sales": 6304.21,
+      "store_mean_customers": 797.07,
+      "store_promo_share": 0.45
+    },
+    "1070": {
+      "store_mean_sales": 7026.41,
+      "store_mean_customers": 869.97,
+      "store_promo_share": 0.45
+    },
+    "1071": {
+      "store_mean_sales": 6025.88,
+      "store_mean_customers": 729.98,
+      "store_promo_share": 0.45
+    },
+    "1072": {
+      "store_mean_sales": 6806.35,
+      "store_mean_customers": 642.4,
+      "store_promo_share": 0.45
+    },
+    "1073": {
+      "store_mean_sales": 7176.48,
+      "store_mean_customers": 913.21,
+      "store_promo_share": 0.45
+    },
+    "1074": {
+      "store_mean_sales": 5148.68,
+      "store_mean_customers": 558.08,
+      "store_promo_share": 0.45
+    },
+    "1075": {
+      "store_mean_sales": 11482.23,
+      "store_mean_customers": 1094.36,
+      "store_promo_share": 0.45
+    },
+    "1076": {
+      "store_mean_sales": 3604.71,
+      "store_mean_customers": 545.92,
+      "store_promo_share": 0.45
+    },
+    "1077": {
+      "store_mean_sales": 4496.09,
+      "store_mean_customers": 497.55,
+      "store_promo_share": 0.45
+    },
+    "1078": {
+      "store_mean_sales": 6766.88,
+      "store_mean_customers": 521.49,
+      "store_promo_share": 0.45
+    },
+    "1079": {
+      "store_mean_sales": 8695.81,
+      "store_mean_customers": 690.57,
+      "store_promo_share": 0.45
+    },
+    "1080": {
+      "store_mean_sales": 10143.75,
+      "store_mean_customers": 839.87,
+      "store_promo_share": 0.44
+    },
+    "1081": {
+      "store_mean_sales": 5885.24,
+      "store_mean_customers": 932.46,
+      "store_promo_share": 0.38
+    },
+    "1082": {
+      "store_mean_sales": 7070.4,
+      "store_mean_customers": 1040.87,
+      "store_promo_share": 0.45
+    },
+    "1083": {
+      "store_mean_sales": 5116.65,
+      "store_mean_customers": 359.3,
+      "store_promo_share": 0.45
+    },
+    "1084": {
+      "store_mean_sales": 6273.52,
+      "store_mean_customers": 809.83,
+      "store_promo_share": 0.45
+    },
+    "1085": {
+      "store_mean_sales": 7590.71,
+      "store_mean_customers": 763.34,
+      "store_promo_share": 0.45
+    },
+    "1086": {
+      "store_mean_sales": 7770.8,
+      "store_mean_customers": 848.22,
+      "store_promo_share": 0.45
+    },
+    "1087": {
+      "store_mean_sales": 6264.15,
+      "store_mean_customers": 614.96,
+      "store_promo_share": 0.45
+    },
+    "1088": {
+      "store_mean_sales": 5089.86,
+      "store_mean_customers": 486.76,
+      "store_promo_share": 0.45
+    },
+    "1089": {
+      "store_mean_sales": 10147.53,
+      "store_mean_customers": 1004.69,
+      "store_promo_share": 0.45
+    },
+    "1090": {
+      "store_mean_sales": 6447.93,
+      "store_mean_customers": 786.58,
+      "store_promo_share": 0.45
+    },
+    "1091": {
+      "store_mean_sales": 8250.27,
+      "store_mean_customers": 696.73,
+      "store_promo_share": 0.45
+    },
+    "1092": {
+      "store_mean_sales": 11924.79,
+      "store_mean_customers": 1165.68,
+      "store_promo_share": 0.44
+    },
+    "1093": {
+      "store_mean_sales": 8327.75,
+      "store_mean_customers": 870.8,
+      "store_promo_share": 0.45
+    },
+    "1094": {
+      "store_mean_sales": 4549.91,
+      "store_mean_customers": 373.58,
+      "store_promo_share": 0.44
+    },
+    "1095": {
+      "store_mean_sales": 4786.95,
+      "store_mean_customers": 678.38,
+      "store_promo_share": 0.45
+    },
+    "1096": {
+      "store_mean_sales": 5434.18,
+      "store_mean_customers": 633.92,
+      "store_promo_share": 0.45
+    },
+    "1097": {
+      "store_mean_sales": 9696.24,
+      "store_mean_customers": 2410.84,
+      "store_promo_share": 0.38
+    },
+    "1098": {
+      "store_mean_sales": 5266.22,
+      "store_mean_customers": 712.28,
+      "store_promo_share": 0.45
+    },
+    "1099": {
+      "store_mean_sales": 7713.69,
+      "store_mean_customers": 974.43,
+      "store_promo_share": 0.4
+    },
+    "1100": {
+      "store_mean_sales": 5441.14,
+      "store_mean_customers": 673.86,
+      "store_promo_share": 0.45
+    },
+    "1101": {
+      "store_mean_sales": 9958.98,
+      "store_mean_customers": 989.5,
+      "store_promo_share": 0.45
+    },
+    "1102": {
+      "store_mean_sales": 7009.19,
+      "store_mean_customers": 708.99,
+      "store_promo_share": 0.44
+    },
+    "1103": {
+      "store_mean_sales": 4975.4,
+      "store_mean_customers": 383.3,
+      "store_promo_share": 0.45
+    },
+    "1104": {
+      "store_mean_sales": 5453.92,
+      "store_mean_customers": 431.52,
+      "store_promo_share": 0.44
+    },
+    "1105": {
+      "store_mean_sales": 4535.86,
+      "store_mean_customers": 508.71,
+      "store_promo_share": 0.45
+    },
+    "1106": {
+      "store_mean_sales": 4884.61,
+      "store_mean_customers": 557.99,
+      "store_promo_share": 0.45
+    },
+    "1107": {
+      "store_mean_sales": 6224.16,
+      "store_mean_customers": 669.84,
+      "store_promo_share": 0.44
+    },
+    "1108": {
+      "store_mean_sales": 5738.38,
+      "store_mean_customers": 591.72,
+      "store_promo_share": 0.45
+    },
+    "1109": {
+      "store_mean_sales": 4929.55,
+      "store_mean_customers": 452.9,
+      "store_promo_share": 0.44
+    },
+    "1110": {
+      "store_mean_sales": 4533.65,
+      "store_mean_customers": 541.65,
+      "store_promo_share": 0.45
+    },
+    "1111": {
+      "store_mean_sales": 5278.23,
+      "store_mean_customers": 455.28,
+      "store_promo_share": 0.45
+    },
+    "1112": {
+      "store_mean_sales": 10315.01,
+      "store_mean_customers": 846.36,
+      "store_promo_share": 0.45
+    },
+    "1113": {
+      "store_mean_sales": 6629.77,
+      "store_mean_customers": 719.61,
+      "store_promo_share": 0.45
+    },
+    "1114": {
+      "store_mean_sales": 20557.21,
+      "store_mean_customers": 3191.01,
+      "store_promo_share": 0.45
+    },
+    "1115": {
+      "store_mean_sales": 6264.2,
+      "store_mean_customers": 431.0,
+      "store_promo_share": 0.45
+    }
+  }
+}

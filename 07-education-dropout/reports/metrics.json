@@ -1,0 +1,89 @@
+{
+  "dataset": {
+    "students": 4424,
+    "features": 36,
+    "dropout": 1421,
+    "enrolled": 794,
+    "graduate": 2209,
+    "dropout_rate": 0.3212025316455696
+  },
+  "models": {
+    "Logistic Regression": {
+      "cv_macro_f1": 0.7035943447523707,
+      "accuracy": 0.7288135593220338,
+      "macro_f1": 0.6927419987702371,
+      "weighted_f1": 0.7434134254018487,
+      "roc_auc_ovr": 0.8767124670098831
+    },
+    "Random Forest": {
+      "cv_macro_f1": 0.7007104560154509,
+      "accuracy": 0.7649717514124293,
+      "macro_f1": 0.7031336501907713,
+      "weighted_f1": 0.7602410572061377,
+      "roc_auc_ovr": 0.8882716276067301
+    },
+    "Histogram Gradient Boosting": {
+      "cv_macro_f1": 0.7191412421216642,
+      "accuracy": 0.7661016949152543,
+      "macro_f1": 0.7120802530964,
+      "weighted_f1": 0.765796215403354,
+      "roc_auc_ovr": 0.8778319810342832
+    }
+  },
+  "selected_model": "Histogram Gradient Boosting",
+  "classes": [
+    "Dropout",
+    "Enrolled",
+    "Graduate"
+  ],
+  "confusion_matrix": [
+    [
+      208,
+      41,
+      35
+    ],
+    [
+      36,
+      83,
+      40
+    ],
+    [
+      15,
+      40,
+      387
+    ]
+  ],
+  "classification_report": {
+    "Dropout": {
+      "precision": 0.803088803088803,
+      "recall": 0.7323943661971831,
+      "f1-score": 0.7661141804788214,
+      "support": 284.0
+    },
+    "Enrolled": {
+      "precision": 0.5060975609756098,
+      "recall": 0.5220125786163522,
+      "f1-score": 0.5139318885448917,
+      "support": 159.0
+    },
+    "Graduate": {
+      "precision": 0.8376623376623377,
+      "recall": 0.8755656108597285,
+      "f1-score": 0.8561946902654868,
+      "support": 442.0
+    },
+    "accuracy": 0.7661016949152543,
+    "macro avg": {
+      "precision": 0.7156162339089168,
+      "recall": 0.7099908518910879,
+      "f1-score": 0.7120802530964,
+      "support": 885.0
+    },
+    "weighted avg": {
+      "precision": 0.7669982887221416,
+      "recall": 0.7661016949152543,
+      "f1-score": 0.765796215403354,
+      "support": 885.0
+    }
+  }
+}
